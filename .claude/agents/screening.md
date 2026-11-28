@@ -11,6 +11,7 @@ Läs först: `docs/thesis.md` (sållningskriterier och poängskalor) och `data/c
 
 ## Gör så här
 1. Hämta listan över de senaste konkurserna: börja med https://www.konkurslistan.se/alla-konkurser (och ?page=2, ?page=3). Hämta sedan bara bolagssidor som är länkade från en sida du redan hämtat; konstruera inga egna adresser. Finns inte WebFetch direkt (vanligt i schemalagda körningar): använd agenten `web-fetch` och skriv alltid de fullständiga adresserna i dess uppdrag – en adress får bara hämtas om den står ordagrant där. Läs **högst 20 sidor per körning** och vänta några sekunder mellan sidorna. Ingen bulk-hämtning.
+   Hoppa över sajterna under "Hoppa över i automatiska körningar" i `docs/sources.md` (bl.a. krafman, merinfo, bolagsfakta, ratsit, kreditrapporten); de blockerar automatisk hämtning. Använd Allabolag och largestcompanies.com.
 2. För varje konkurs: notera namn, organisationsnummer, ort, bransch, konkursdatum och, om sidan visar det, omsättning och anställda.
 3. Sålla:
    - Omsättning under 50 Mkr → hoppa över helt; returnera det inte. Saknas omsättning i listan: hämta bolagssidan. Är omsättningen fortfarande okänd → hoppa över.
