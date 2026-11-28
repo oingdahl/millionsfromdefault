@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-11-28",
+    "author": "vd",
+    "title": "Vecka 48: tunn pipeline efter 50 Mkr-gränsen",
+    "decisions": [
+      {
+        "text": "Avföra Naturskog AB (skogsskötsel, AI-poäng 7,6, fysisk verksamhet, oklar kundbas)?",
+        "company_id": "5566208012",
+        "deadline": "2026-12-02"
+      },
+      {
+        "text": "Avföra Valbo Transport (AI-poäng 7,8, förlorad huvudkund, belånade fordon)? Beslutet från 23/11 är fortfarande öppet.",
+        "company_id": "5561076257",
+        "deadline": "2026-12-02"
+      },
+      {
+        "text": "Behålla omsättningsgränsen 50 Mkr eller sänka den (t.ex. 20 eller 30 Mkr)? Med 50 Mkr finns inget bolag med hög prioritet i pipelinen.",
+        "company_id": null,
+        "deadline": "2026-12-04"
+      }
+    ],
+    "body": "## Läget\n- **2 aktiva bolag** (båda `granskas`), 4 avförda. Efter beslutet 27/11 om minst 50 Mkr i omsättning flyttades de mindre bolagen till arkivet, bland dem Agera & Partners och Emrus (förra veckans beslut om dem utgår).\n- Sedan 23/11: daglig screening 24–27/11 och 3 nya analyser. MTS Malmö, Rhenus Logistics, Leif Grimsrud och Olle Lind Golv är avförda.\n- Ingen buddeadline är annonserad. Inget bolag har deadline inom 14 dagar.\n\n## Fördjupat denna körning\n- **Naturskog AB** (skogsskötsel, Vallentuna, 61 Mkr, 40 anst.): egen konkursansökan 20/11, konkurs 23/11. Marginal 8 % 2023, nära noll 2024. Kärnan är fysiskt skogsarbete. AI-poäng **7,6**, uppsida ~7 Mkr (låg säkerhet). Förvaltare ej publicerad. *Föreslås avföras.*\n- Inga fler bolag klarade 50 Mkr-gränsen, så bara ett av tre möjliga fördjupades.\n\n## Topp just nu (bara 2 aktiva)\n1. **Valbo Transport** (åkeri, 78 Mkr): AI-poäng 7,8. Förlorad huvudkund, belånade fordon. Väntar på ert beslut sedan 23/11.\n2. **Naturskog AB** (skogsskötsel, 61 Mkr): AI-poäng 7,6. Fysisk verksamhet, oklart om kunderna följer med.\n\nInget bolag i pipelinen når hög prioritet (≥ 12). Med 50 Mkr-gränsen klarar få nya konkurser sållningen.\n\n## Nästa vecka\n- **Screening:** varje vardag 07:12. Bolag ≥ 50 Mkr med preliminär poäng ≥ 11 analyseras direkt.\n- **Researchchef:** bevakar förvaltare och försäljningsannonser för Valbo och Naturskog.\n- **VD:** nästa rapport måndag 30/11, eller tidigare om ett bolag får buddeadline.\n- Inga mejl skickas av agenterna. Utkast ligger i analysfilerna."
+  },
+  {
     "date": "2026-11-23",
     "author": "vd",
     "title": "Vecka 48: första pipelinen – Agera & Partners leder",

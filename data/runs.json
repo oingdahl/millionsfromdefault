@@ -1,5 +1,35 @@
 [
   {
+    "at": "2026-11-28 20:00",
+    "task": "vd-rapport",
+    "result": "delvis",
+    "new_companies": 0,
+    "pages_read": 6,
+    "denied": [
+      {
+        "url": "https://krafman.se/naturskog-ab/5566208012/sammanfattning",
+        "error": "client_error (web-fetch)"
+      },
+      {
+        "url": "https://www.merinfo.se/foretag/Naturskog-AB-5566208012/2k1z5l8-gnr4",
+        "error": "client_error (web-fetch)"
+      },
+      {
+        "url": "https://www.bolagsfakta.se/5566208012-Naturskog_AB",
+        "error": "client_error (web-fetch)"
+      },
+      {
+        "url": "https://www.ratsit.se/5566208012-Naturskog_AB",
+        "error": "client_error (web-fetch)"
+      },
+      {
+        "url": "https://kreditrapporten.se/betalningsanmarkningar/5566208012/naturskog-ab/430e3dd0b168",
+        "error": "client_error (web-fetch)"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, web-fetch-agent ja; alla adresser från WebSearch i körningen. Bara ett bolag (Naturskog) var kvar att fördjupa efter 50 Mkr-gränsen; analys klar (AI-poäng 7,6, förvaltare ej publicerad). 6 sidor gav HTTP 200 (allabolag, largestcompanies, funnelfeedr, naturskog.se; två mergerlinks-sidor var inloggningsvägg), 5 nekades. Rapport skriven. Repot fanns redan klonat."
+  },
+  {
     "at": "2026-11-27 07:12",
     "task": "screening",
     "result": "delvis",
