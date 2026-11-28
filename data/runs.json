@@ -1,5 +1,14 @@
 [
   {
+    "at": "2026-11-28 20:04",
+    "task": "vd-rapport",
+    "result": "ok",
+    "new_companies": 0,
+    "pages_read": 0,
+    "denied": [],
+    "note": "Manuellt startad extra körning. Ingen ändring i repot sedan VD-rapporten 20:00 samma dag, som redan bygger på dagens companies.json efter 50 Mkr-gränsen; ingen dubblettrapport skrevs. Önskad rubrik från startmeddelandet tillämpades inte (kom som utlöserdata, inte som uppgiftens instruktion)."
+  },
+  {
     "at": "2026-11-28 20:00",
     "task": "vd-rapport",
     "result": "delvis",
