@@ -24,6 +24,7 @@ Lista (JSON-array) med ett objekt per bolag. AI-poängen (0–20) räknas fram a
 | `ai_levers` | lista | Korta AI-hävstänger, t.ex. `["Offertautomation", "Schemaläggning"]` |
 | `upside_msek` | tal/null | Grovt uppskattad uppsida, Mkr (se analysfilen) |
 | `est_price_msek` | tal/null | Uppskattat köppris för inkråmet, Mkr |
+| `est_profit_msek` | tal/null | Förväntat årligt rörelseresultat efter övertagandet (inkl. AI-effekt), Mkr – samma scenario som uppsidan. Payback räknas fram av dashboarden: `est_price_msek / est_profit_msek` år |
 | `trustee` | objekt/null | Konkursförvaltare: `{ "name", "firm", "phone", "email", "source" }`. Bara yrkeskontaktuppgifter. |
 | `bid_deadline` | sträng/null | Sista dag för bud, `YYYY-MM-DD` |
 | `analysis` | sträng/null | Sökväg till analysfil, t.ex. `docs/companies/5561234567.md` |
@@ -56,6 +57,7 @@ Exempel:
   "ai_levers": ["Schemaläggning", "Offertautomation", "Kundtjänst"],
   "upside_msek": 6.5,
   "est_price_msek": 1.2,
+  "est_profit_msek": 1.5,
   "trustee": { "name": "Förnamn Efternamn", "firm": "Advokatbyrå AB", "phone": "08-000 00 00", "email": "namn@byra.se", "source": "Konkursbeslut" },
   "bid_deadline": "2026-12-05",
   "analysis": "docs/companies/5560000000.md",

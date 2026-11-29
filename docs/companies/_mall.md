@@ -48,6 +48,7 @@ Källor:
 | Uppskattat köppris | | |
 | Multipel | | |
 | **Uppsida** | | |
+| **Payback** | år | köppris / resultat efter AI (rörelsekapital ej inräknat) |
 
 ## Röda flaggor
 

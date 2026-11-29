@@ -21,7 +21,8 @@ Läs först: `docs/thesis.md`, `docs/companies/_mall.md`, bolagets rad i `data/c
    - Omsättning × marginal efter AI (motivera antagandet) = möjligt resultat
    - Uppskattat köppris för inkråmet (motivera)
    - Uppsida = möjligt resultat × rimlig multipel − köppris
-   Märk alla antaganden. Detta är en grov uppskattning, inte en värdering.
+   - Payback = köppris / resultat efter AI (år). Ange rörelsekapitalbehov separat om det är betydande.
+   Märk alla antaganden. Detta är en grov uppskattning, inte en värdering. Returnera `est_profit_msek` (resultat efter AI, samma scenario som uppsidan) tillsammans med `upside_msek` och `est_price_msek`.
 7. **Röda flaggor:** gå igenom listan i `docs/thesis.md`.
 8. **Skriv** `docs/companies/<orgnr>.md` enligt mallen och returnera de fält som ska uppdateras i `data/companies.json` till researchchef.
 

@@ -23,6 +23,7 @@
     ],
     "upside_msek": -5,
     "est_price_msek": 15,
+    "est_profit_msek": 2.4,
     "trustee": {
       "name": "Jonas Vandér",
       "firm": "Advokatfirman Abersten Gävle AB",
@@ -64,6 +65,7 @@
     ],
     "upside_msek": 5.8,
     "est_price_msek": 2,
+    "est_profit_msek": 1.95,
     "trustee": {
       "name": "Johan Klåvus",
       "firm": "Trägårdh Advokatbyrå AB",
@@ -106,6 +108,7 @@
     ],
     "upside_msek": 3,
     "est_price_msek": 1,
+    "est_profit_msek": 1.0,
     "trustee": {
       "name": "Johan Klåvus",
       "firm": "Trägårdh Advokatbyrå AB",
@@ -147,6 +150,7 @@
     ],
     "upside_msek": 6.5,
     "est_price_msek": 2.5,
+    "est_profit_msek": 3.0,
     "trustee": {
       "name": "Hedvig Mårstad",
       "firm": "Lindskog Malmström Advokatbyrå KB",
@@ -187,6 +191,7 @@
     ],
     "upside_msek": 7,
     "est_price_msek": 3,
+    "est_profit_msek": 2.5,
     "trustee": null,
     "bid_deadline": null,
     "analysis": "docs/companies/5566208012.md",
@@ -222,6 +227,7 @@
     ],
     "upside_msek": 8.2,
     "est_price_msek": 5,
+    "est_profit_msek": 3.3,
     "trustee": {
       "name": "Johan Sölveland",
       "firm": "Ackordscentralen Väst Aktiebolag",

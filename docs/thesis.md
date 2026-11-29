@@ -44,6 +44,12 @@ Max 20. Låg adoption förstärker bara effektiviseringen; den straffar inte bol
 
 Preliminära poäng från screening märks "Preliminärt:" i `notes`. Analys sätter slutliga poäng.
 
+## Payback (beslut 2026-11-29)
+För analyserade bolag anges **payback i år** = uppskattat köppris / förväntat årligt rörelseresultat efter övertagandet (inkl. AI-effekt), i samma scenario som uppsidan. Det visar hur snabbt köpesumman betalas tillbaka av bolagets eget resultat.
+- Rörelsekapital, omstartskostnader och upptrappningstid ingår inte; nämn dem i analysen om de är betydande.
+- Är förväntat resultat noll eller negativt finns ingen payback (visas som "ingen").
+- Fält: `est_price_msek` och `est_profit_msek` i `data/companies.json`.
+
 ## Signaler på hög potential
 - Kundbas och säljkanal som kan bära en AI-tjänst (telefoni, IT, bokföring, försäkring, bemanning)
 - Branscher där den som svarar först får jobbet (hantverk på offert, flytt, städ, service)

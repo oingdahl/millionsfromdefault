@@ -138,18 +138,20 @@
   .scrollbox { height: 175px; overflow-y: auto; padding-right: 6px; overscroll-behavior: contain; }
   .scrollbox::-webkit-scrollbar { width: 5px; }
   .toplist { margin-bottom: 22px; }
-  .top-row { display: grid; grid-template-columns: 44px minmax(0, 1.4fr) minmax(0, 1fr) 84px 90px 110px; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+  .top-row { display: grid; grid-template-columns: 44px minmax(0, 1.4fr) minmax(0, 1fr) 84px 90px 72px 110px; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
   .top-row:last-child { border-bottom: 0; }
   .top-row .nm { font-weight: 600; overflow-wrap: anywhere; }
   .top-row .parts { display: block; font: 400 11px var(--mono); color: var(--muted); margin-top: 2px; }
   .top-row .ind { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .top-row .r { font-family: var(--mono); text-align: right; color: var(--muted); }
+  .top-row .pb.good { color: var(--good); }
   .top-row .go { text-align: right; font: 600 12px var(--mono); }
   .top-row .go .none { color: var(--muted); font-weight: 400; }
   @media (max-width: 700px) {
     .top-row { grid-template-columns: 44px minmax(0, 1fr) auto; row-gap: 2px; }
-    .top-row .ind { grid-column: 2 / 4; grid-row: 2; }
+    .top-row .ind { grid-column: 2 / 3; grid-row: 2; }
     .top-row .r.rev, .top-row .r.up { display: none; }
+    .top-row .r.pb { grid-column: 3; grid-row: 2; }
     .top-row .go { grid-column: 3; grid-row: 1; }
     .top-head .ind { display: none; }
   }
@@ -200,7 +202,7 @@
 </header>
 <main>
   <div class="tiles" id="tiles"></div>
-  <div class="card toplist"><h2>Prioriterade case</h2><p class="hint">Aktiva bolag med minst 50 Mkr i omsättning, sorterade på AI-poäng (0–20, hög prioritet ≥ 12). E/I/S/K = effektivisering (viktad med AI-adoption), nya intäkter, snabbhet, köpbarhet. Klicka på ett bolag för att gå till dess bolagskort.</p><div class="top-row top-head"><span>Poäng</span><span>Bolag · delpoäng</span><span>Bransch</span><span class="r rev">Omsättning</span><span class="r up">Uppsida</span><span class="go">Analys</span></div><div id="toplist"></div></div>
+  <div class="card toplist"><h2>Prioriterade case</h2><p class="hint">Aktiva bolag med minst 50 Mkr i omsättning, sorterade på AI-poäng (0–20, hög prioritet ≥ 12). E/I/S/K = effektivisering (viktad med AI-adoption), nya intäkter, snabbhet, köpbarhet. Payback = köppris / förväntat årsresultat efter övertagandet (rörelsekapital ej inräknat). Klicka på ett bolag för att gå till dess bolagskort.</p><div class="top-row top-head"><span>Poäng</span><span>Bolag · delpoäng</span><span>Bransch</span><span class="r rev">Omsättning</span><span class="r up">Uppsida</span><span class="r pb">Payback</span><span class="go">Analys</span></div><div id="toplist"></div></div>
   <div class="card report section"><h2>VD-rapport</h2><div id="report"></div></div>
   <div class="grid2">
     <div class="card"><h2>Kommande buddeadlines</h2><div class="list-head"><span>Bolag</span><span>Sista budag · dagar kvar</span></div><div id="deadlines"></div></div>
@@ -238,6 +240,7 @@ const COLS = [
   { k: 'ai_speed', t: 'Snabbhet', num: true },
   { k: 'buyability', t: 'Köpbarhet', num: true },
   { k: 'upside_msek', t: 'Uppsida (Mkr)', num: true },
+  { k: 'payback', t: 'Payback (år)', num: true },
   { k: 'bid_deadline', t: 'Buddeadline' },
   { k: 'status', t: 'Status' },
   { k: 'found_by', t: 'Hittad av' },
@@ -248,6 +251,8 @@ const COLS = [
 ];
 const STATUSES = ['ny', 'granskas', 'kontaktad', 'bud', 'avslutad'];
 let data = [], sortKey = 'priority', sortAsc = false;
+const payback = r => r.est_price_msek == null || r.est_profit_msek == null ? null : (r.est_profit_msek <= 0 ? Infinity : r.est_price_msek / r.est_profit_msek);
+const fmtPayback = v => v == null ? '–' : (v === Infinity ? 'ingen' : v.toLocaleString('sv-SE', { maximumFractionDigits: 1 }) + ' år');
 const MIN_REVENUE_KSEK = 50000; // beslut 2026-11-27: bara bolag med minst 50 Mkr
 const HIGH = 12;
 const fmtScore = v => v == null ? '–' : v.toLocaleString('sv-SE', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
@@ -269,7 +274,8 @@ async function load(file = 'companies.json') {
 function prep(rows) {
   return rows.map(r => ({ ...r,
     priority: [r.ai_adoption, r.ai_efficiency, r.ai_revenue, r.ai_speed, r.buyability].some(v => v == null) ? null
-      : Math.round((r.ai_efficiency * (6 - r.ai_adoption) / 5 + r.ai_revenue + r.ai_speed + r.buyability) * 10) / 10 }));
+      : Math.round((r.ai_efficiency * (6 - r.ai_adoption) / 5 + r.ai_revenue + r.ai_speed + r.buyability) * 10) / 10,
+    payback: payback(r) }));
 }
 
 function count(rows, key) {
@@ -343,6 +349,7 @@ function renderStatic() {
       <span class="ind">${esc(r.industry || '')}</span>
       <span class="r rev">${r.revenue_ksek != null ? (r.revenue_ksek / 1000).toLocaleString('sv-SE', { maximumFractionDigits: 1 }) + ' Mkr' : '–'}</span>
       <span class="r up">${r.upside_msek != null ? '↑ ' + r.upside_msek.toLocaleString('sv-SE') + ' Mkr' : ''}</span>
+      <span class="r pb${payback(r) != null && payback(r) <= 3 ? ' good' : ''}">${fmtPayback(payback(r))}</span>
       <span class="go">${r.analysis ? link(r, 'Analys →') : '<span class="none">ej analyserad</span>'}</span>
     </div>`).join('') : '<span class="muted">Inga bedömda bolag än</span>';
   const dates = data.map(r => r.updated).filter(Boolean).sort();
@@ -384,7 +391,7 @@ function renderTable() {
       <div class="chips">${chip('Adoption', r.ai_adoption, 's' + r.ai_adoption)}${chip('Effektiv.', r.ai_efficiency, 'p')}${chip('Intäkter', r.ai_revenue, 'p')}${chip('Snabbhet', r.ai_speed, 'p')}${chip('Köpbarhet', r.buyability, 'p')}</div>
       <dl class="facts">
         ${fact('Omsättning', mkr(r.revenue_ksek))}${fact('Anställda', r.employees)}${fact('Konkursdatum', esc(r.bankruptcy_date || ''))}
-        ${fact('Uppsida', r.upside_msek != null ? r.upside_msek.toLocaleString('sv-SE') + ' Mkr' : null)}${fact('Köppris', r.est_price_msek != null ? r.est_price_msek.toLocaleString('sv-SE') + ' Mkr' : null)}${fact('Buddeadline', dl)}
+        ${fact('Uppsida', r.upside_msek != null ? r.upside_msek.toLocaleString('sv-SE') + ' Mkr' : null)}${fact('Köppris', r.est_price_msek != null ? r.est_price_msek.toLocaleString('sv-SE') + ' Mkr' : null)}${fact('Resultat/år efter övertag', r.est_profit_msek != null ? r.est_profit_msek.toLocaleString('sv-SE') + ' Mkr' : null)}${fact('Payback', payback(r) != null ? fmtPayback(payback(r)) : null)}${fact('Buddeadline', dl)}
         ${fact('Förvaltare', t ? trusteeHtml(t) : null, true)}${fact('Hittad av', esc(r.found_by || ''))}${fact('Uppdaterad', esc(r.updated || ''))}
       </dl>
       ${(r.ai_levers || []).length ? `<div class="levers">${r.ai_levers.map(l => `<span>${esc(l)}</span>`).join('')}</div>` : ''}
