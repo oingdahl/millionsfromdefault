@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-11-30",
+    "author": "vd",
+    "title": "Vecka 49: inga nya bolag, tre beslut väntar",
+    "decisions": [
+      {
+        "text": "Avföra Valbo Transport (AI-poäng 7,8, förlorad huvudkund, belånade fordon)? Beslutet har varit öppet sedan 23/11.",
+        "company_id": "5561076257",
+        "deadline": "2026-12-02"
+      },
+      {
+        "text": "Avföra Naturskog AB (AI-poäng 7,6, fysisk verksamhet, ingen förvaltare publicerad)?",
+        "company_id": "5566208012",
+        "deadline": "2026-12-02"
+      },
+      {
+        "text": "Behålla omsättningsgränsen 50 Mkr eller sänka den (t.ex. till 30 Mkr)? Morgonens screening hittade inget nytt bolag över 50 Mkr bland ca 100 konkurser, medan Relqona (41,7 Mkr) och Carowa (30,9 Mkr) hade fallit inom en sänkt gräns.",
+        "company_id": null,
+        "deadline": "2026-12-04"
+      }
+    ],
+    "body": "## Läget\n- **2 aktiva bolag** (båda `granskas`), 4 avförda. Inga nya bolag sedan rapporten 28/11.\n- Screeningen i morse (07:12) gick igenom ca 100 konkurser från 25–27/11. Inget nytt bolag når 50 Mkr. Högsta kända omsättning: Relqona 41,7 Mkr och Carowa 30,9 Mkr.\n- Tre bolag som screeningen inte hann kontrollera (Ferconsulting, Bofabriken Konsult, SJT International) gick inte att hitta på Allabolag eller largestcompanies. Därför fördjupades inget bolag denna vecka.\n- Varken Valbo eller Naturskog har fått någon annonserad försäljning eller buddeadline. För Naturskog har ingen förvaltare publicerats. Inget bolag har deadline inom 14 dagar.\n\n## Topp just nu (bara 2 aktiva)\n1. **Valbo Transport** (åkeri, Gävle, 78 Mkr): AI-poäng 7,8. Huvudkunden förlorades och fordonen är belånade. Beslutet har varit öppet sedan 23/11.\n2. **Naturskog AB** (skogsskötsel, Vallentuna, 61 Mkr): AI-poäng 7,6. Verksamheten är fysisk och det är oklart om kunderna följer med.\n\nInget bolag i pipelinen når hög prioritet (≥ 12). Med 50 Mkr-gränsen har screeningen inte hittat något nytt bolag på en vecka.\n\n## Nästa vecka\n- **Screening:** varje vardag 07:12. Den antecknar organisationsnummer för bolag som inte hinner kontrolleras, så att de kan följas upp.\n- **Researchchef:** bevakar förvaltare och försäljningar för Valbo och Naturskog.\n- **VD:** nästa rapport onsdag 2/12 11:47.\n- Agenterna skickar inga mejl. Utkasten ligger i analysfilerna."
+  },
+  {
     "date": "2026-11-28",
     "author": "vd",
     "title": "Vecka 48: tunn pipeline efter 50 Mkr-gränsen",
