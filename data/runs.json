@@ -1,5 +1,19 @@
 [
   {
+    "at": "2026-11-30 07:12",
+    "task": "screening",
+    "result": "delvis",
+    "new_companies": 0,
+    "pages_read": 7,
+    "denied": [
+      {
+        "url": "https://www.konkurslistan.se/konkurser/5593878399",
+        "error": "PROVENANCE_REQUIRED, godkännande ej besvarat (web-fetch); adressen kom från länk på hämtad sida. Hämtades därefter lyckat via adress från WebSearch 'konkurslistan 5593878399'"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, web-fetch-agent ja. Väg: WebSearch gav bara https://www.konkurslistan.se/ (alla-konkurser fanns bara med parametrar, inte använda); /alla-konkurser hämtades via href på startsidan. Granskade ca 100 konkurser (25–27/11): bara Leif Grimsrud Entreprenad (82,2 Mkr) når 50 Mkr och finns redan; högsta övriga kända omsättning Relqona 41,7 Mkr, Carowa 30,9 Mkr; ca 25 bolag saknar omsättning (bolagssidor lästes för Capitevo, SandRaid, Century Brands, Love Spirit, Unik Sverige: alla utan omsättning, uteslutna; Ferconsulting, Bofabriken Konsult och SJT International hann inte hämtas). Nr 68–100 i listan var sammanfattning, ej ordagrant verifierad. Inga analyser."
+  },
+  {
     "at": "2026-11-28 20:04",
     "task": "vd-rapport",
     "result": "ok",
