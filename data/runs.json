@@ -1,5 +1,35 @@
 [
   {
+    "at": "2026-12-01 07:12",
+    "task": "screening",
+    "result": "delvis",
+    "new_companies": 0,
+    "pages_read": 5,
+    "denied": [
+      {
+        "url": "https://www.konkurslistan.se/konkurser/5590202460",
+        "error": "PROVENANCE_REQUIRED, godkännande ej besvarat (web-fetch); adressen kom från länk på hämtad sida. Uppföljande WebSearch 'konkurslistan <orgnr>' gav inga konkurslistan-adresser"
+      },
+      {
+        "url": "https://www.konkurslistan.se/konkurser/5564142163",
+        "error": "PROVENANCE_REQUIRED, godkännande ej besvarat (web-fetch); adressen kom från länk på hämtad sida. Uppföljande WebSearch 'konkurslistan <orgnr>' gav inga konkurslistan-adresser"
+      },
+      {
+        "url": "https://www.konkurslistan.se/konkurser/5593878399",
+        "error": "PROVENANCE_REQUIRED, godkännande ej besvarat (web-fetch); adressen kom från länk på hämtad sida. Uppföljande WebSearch 'konkurslistan <orgnr>' gav inga konkurslistan-adresser"
+      },
+      {
+        "url": "https://www.konkurslistan.se/konkurser/5568569817",
+        "error": "PROVENANCE_REQUIRED, godkännande ej besvarat (web-fetch); adressen kom från länk på hämtad sida. Uppföljande WebSearch 'konkurslistan <orgnr>' gav inga konkurslistan-adresser"
+      },
+      {
+        "url": "https://www.konkurslistan.se/konkurser/5594980749",
+        "error": "PROVENANCE_REQUIRED, godkännande ej besvarat (web-fetch); adressen kom från länk på hämtad sida. Uppföljande WebSearch 'konkurslistan <orgnr>' gav inga konkurslistan-adresser"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, web-fetch-agent ja. Väg: WebSearch gav bara https://www.konkurslistan.se/ som ren adress; /alla-konkurser hämtades via href på startsidan. Granskade 100 konkurser (25–30/11): ingen ny når 50 Mkr (högst Relqona 41,7 Mkr, Dahlton safety 8,2 Mkr); Leif Grimsrud Entreprenad (82,2 Mkr) finns redan. Omsättning okänd för ca 40 bolag, mestadels holding, föreningar och småbolag; Capitevo, Century Brands och Health and Wellness kontrollerades (okänd resp. 0,6 Mkr), SafBon, Aviator, Unik Sverige, SJT och Ferconsulting kunde inte hämtas. Inga nya bolag, inga analyser."
+  },
+  {
     "at": "2026-11-30 07:42",
     "task": "vd-rapport",
     "result": "ok",
