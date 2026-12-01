@@ -1,5 +1,19 @@
 [
   {
+    "at": "2026-12-01 09:09",
+    "task": "screening",
+    "result": "delvis",
+    "new_companies": 0,
+    "pages_read": 1,
+    "denied": [
+      {
+        "url": "https://www.konkurslistan.se/alla-konkurser",
+        "error": "Hämtades inte: WebSearch gav bara varianter med _page=-parametrar (gamla sidor), aldrig den rena adressen, och konstruerade adresser är förbjudna"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch 'konkurslistan.se konkurser' -> https://www.konkurslistan.se/ via web-fetch (HTTP 200). Sidan gav bara 100 bolagsnamn utan orgnr, omsättning eller bolagslänkar, så ingen konkurs kunde omsättningskontrolleras mot 50 Mkr-gränsen; 100 namn granskades, 0 verifierades över gränsen. Fem kompletterande WebSearch (Markforged Sweden, Capitevo Data Centres, Relqona Scandinavia, Century Brands, Netsolution Consulting) gav varken orgnr, omsättning eller konkurslistan-adresser. Inga analyser."
+  },
+  {
     "at": "2026-12-01 07:12",
     "task": "screening",
     "result": "delvis",
