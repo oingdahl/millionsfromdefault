@@ -1,5 +1,14 @@
 [
   {
+    "at": "2026-12-02 07:13",
+    "task": "screening",
+    "result": "ok",
+    "new_companies": 1,
+    "pages_read": 4,
+    "denied": [],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch 'konkurslistan.se konkurser' -> https://www.konkurslistan.se/ -> två web-fetch-uppdrag (A och B) via 'Sök konkurser' -> /alla-konkurser; inga nekanden. Granskade 100 konkurser (post 1–74 ordagrant, 75–100 via modellsammanfattning, ej ordagrant). 62 under 50 Mkr, 37 saknade omsättning efter alla steg (8 WebSearch-kontroller: Dalexo, MoveCare, Europa Larm, Capitevo, Jaffo Bygg, Sjösås Bil, Century Brands, Hic – inga allabolag/largestcompanies-adresser; Hic bekräftades via syna.se/funnelfeedr), 1 över gränsen: Hic CONSTRUCTION Sydost AB (167 Mkr, prel. AI-poäng 7,4). Inga analyser (ingen ≥ 11)."
+  },
+  {
     "at": "2026-12-01 09:44",
     "task": "screening",
     "result": "delvis",
