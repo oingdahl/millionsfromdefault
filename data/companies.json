@@ -255,25 +255,37 @@
     "employees": 20,
     "bankruptcy_date": "2026-11-30",
     "source_url": "https://www.konkurslistan.se/konkurser/5594224924",
-    "ai_adoption": 2,
+    "ai_adoption": 3,
     "ai_efficiency": 3,
     "ai_revenue": 1,
     "ai_speed": 2,
-    "buyability": 2,
-    "ai_levers": [],
-    "upside_msek": null,
-    "est_price_msek": null,
-    "est_profit_msek": null,
-    "trustee": null,
+    "buyability": 1,
+    "ai_levers": [
+      "AI-stödd anbudskalkyl och mängdavtagning",
+      "UE-upphandling: anbudsjämförelse och avvikelsekontroll",
+      "ÄTA-fångst och slutreglering ur byggdokumentation",
+      "Veckovis projekt- och likviditetsprognos",
+      "Genererade KMA-planer, egenkontroller och D&U-dokumentation"
+    ],
+    "upside_msek": 19,
+    "est_price_msek": 1,
+    "est_profit_msek": 5.0,
+    "trustee": {
+      "name": "Henrik Snellman",
+      "firm": "Avant Advokater AB",
+      "phone": "0470-70 94 92",
+      "email": "hs@avantadvokater.se",
+      "source": "https://www.konkurslistan.se/konkurser/5594224924 (förvaltare, byrå); https://www.avantadvokater.se (telefon, mejl), båda hämtade 2026-12-02"
+    },
     "bid_deadline": null,
-    "analysis": null,
-    "status": "ny",
+    "analysis": "docs/companies/5594224924.md",
+    "status": "granskas",
     "outcome": null,
     "found_by": "screening",
-    "assigned_to": null,
+    "assigned_to": "vd",
     "added": "2026-12-02",
     "updated": "2026-12-02",
     "updated_by": "researchchef",
-    "notes": "Preliminärt: AI-poäng ca 7,4/20 (eff 3, adoption 2, rev 1, snabbhet 2, köpbarhet 2) – under analyströskeln 11, ej analyserat. Omsättning 167 187 tkr enligt konkurslistan.se (listan, 2026-12-02); Syna anger 167 199 tkr och resultat 770 tkr för 2025 (https://upplysningar.syna.se/foretag/5594224924/hic-construction-sydost-ab, hämtad 2026-12-02), funnelfeedr anger 81 Mkr utan årtal (motsägelse, ej verifierat). Anställda 20 (listan/Syna). Bolaget registrerat 2023-02-16, rörelsemarginal ca 0,5 %. Entreprenadbolag med låg marginal; köpbarhet svag (inget kundregister/avtal verifierat, förvaltare ej kontrollerad). Uppgifter om ägare/koncern saknas (null). Estimated: false för siffror, poängen är preliminära uppskattningar."
+    "notes": "Analys 2026-12-02: AI-poäng 5,8/20 (adoption 3: vanliga affärssystem; eff 3: kalkyl/ÄTA/KMA men kärnan är fysiskt bygge; rev 1: kunderna köper byggnader; snabbhet 2: offentlig upphandling avgörs på pris; köpbarhet 1: kontrakt, ramavtal, personal och varumärke följer inte med). Omsättning 2023 13,9 Mkr (förkortat år), 2024 81,0 Mkr (rörelseresultat 1,7 Mkr, 17 anst.; ÅR 2024 via api.risika.dk), 2025 167,2 Mkr (årets resultat 770 tkr; Syna, hämtad 2026-12-02). Funnelfeedrs 81 Mkr gäller 2024. Rörelseresultat 2025 ej hittat. Ingår i koncern; varumärket Hic Construction hör troligen till koncernbolaget Hic CONSTRUCTION AB 559256-8579 (ej i konkurs enligt tillgängliga källor). Konkurs 2026-11-30, Jönköpings tingsrätt enligt konkurslistan (avviker från Växjö, kontrollera). Förvaltare Henrik Snellman, Avant Advokater; ingen budfrist (avantadvokater.se/konkursanbud 2026-12-02), konkurslistan visar 'Försäljning pågår'. Boet: 8 fordon (mest släp), inga varumärken eller fastigheter. Estimated: true för marginal 2025 (~1 %), marginal efter AI (3 %), köppris (1 Mkr), uppsida och vinst; uppsidan förutsätter full volym, med 30 % kvar ca 5 Mkr. Rörelsekapitalbehov 15–25 Mkr plus garantier. Rekommendation: avför."
   }
 ]
