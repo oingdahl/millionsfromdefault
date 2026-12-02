@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-02",
+    "author": "vd",
+    "title": "Vecka 49 onsdag: Hic analyserad (5,8), fyra beslut väntar",
+    "decisions": [
+      {
+        "text": "Avföra Hic CONSTRUCTION Sydost (AI-poäng 5,8, kontrakt och varumärke följer inte med, boet är fordon)?",
+        "company_id": "5594224924",
+        "deadline": "2026-12-07"
+      },
+      {
+        "text": "Avföra Valbo Transport (AI-poäng 7,8)? Öppet sedan 23/11, deadline 2/12 passerad.",
+        "company_id": "5561076257",
+        "deadline": "2026-12-07"
+      },
+      {
+        "text": "Avföra Naturskog AB (AI-poäng 7,6)? Deadline 2/12 passerad.",
+        "company_id": "5566208012",
+        "deadline": "2026-12-07"
+      },
+      {
+        "text": "Behålla omsättningsgränsen 50 Mkr eller sänka den (t.ex. till 30 Mkr)? På en vecka har bara Hic nått gränsen, och den bolagets poäng är låg.",
+        "company_id": null,
+        "deadline": "2026-12-04"
+      }
+    ],
+    "body": "## Läget\n- **3 aktiva bolag** (alla `granskas`), 4 avförda. Sedan måndagen: **1 nytt bolag**, Hic CONSTRUCTION Sydost (screening 2/12).\n- Screeningen 1–2/12 gick igenom ca 200 konkurser. Bara Hic nådde 50 Mkr. Ca 35–40 bolag per dag saknar känd omsättning.\n- Inget bolag har buddeadline inom 14 dagar. Inga beslut har kommit från OI/FW sedan måndagen.\n\n## Fördjupat i dag: Hic CONSTRUCTION Sydost (Växjö)\n- Byggentreprenör, **167 Mkr 2025** (81 Mkr 2024), konkurs 30/11. Motsägelsen 167 vs 81 Mkr är löst: olika år.\n- **AI-poäng 5,8/20.** Kontrakt, ramavtal, personal och varumärket följer inte med; varumärket ägs troligen av koncernbolaget Hic CONSTRUCTION AB, som inte är i konkurs. Boet är i praktiken släpvagnar och en skåpbil.\n- Förvaltare: Henrik Snellman, Avant Advokater. Försäljning pågår, ingen budfrist.\n- **Rekommendation: avför.**\n\n## Topp just nu\n1. **Valbo Transport** (åkeri, 78 Mkr): 7,8. Förlorad huvudkund, belånade fordon.\n2. **Naturskog AB** (skogsskötsel, 61 Mkr): 7,6. Fysisk verksamhet, ingen förvaltare publicerad.\n3. **Hic CONSTRUCTION Sydost** (bygg, 167 Mkr): 5,8. Inget att köpa som bär värde.\n\nInget bolag når hög prioritet (≥ 12). Med 50 Mkr-gränsen och ingen träff ≥ 11 på en vecka är gränsen den viktigaste frågan.\n\n## Fram till måndag 7/12\n- **Screening:** varje vardag 07:12; analyserar direkt nya bolag med prel. AI-poäng ≥ 11.\n- **Researchchef:** bevakar försäljning/förvaltare för Valbo, Naturskog och Hic.\n- **VD:** 2 fördjupningar kvar denna vecka om screeningen hittar kandidater. Nästa rapport måndag 7/12 07:42.\n- Inga mejl skickas. Utkast till förvaltare finns i analysfilerna."
+  },
+  {
     "date": "2026-11-30",
     "author": "vd",
     "title": "Vecka 49: inga nya bolag, tre beslut väntar",
