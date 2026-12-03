@@ -1,5 +1,14 @@
 [
   {
+    "at": "2026-12-03 07:12",
+    "task": "screening",
+    "result": "ok",
+    "new_companies": 0,
+    "pages_read": 4,
+    "denied": [],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch 'konkurslistan.se konkurser' -> https://www.konkurslistan.se/ -> två web-fetch-uppdrag (A och B) via 'Sök konkurser' -> /alla-konkurser; inga nekanden. Granskade 100 konkurser (post 1–73 ordagrant, 74–100 via modellsammanfattning, ej ordagrant). 66 under 50 Mkr, 33 saknade omsättning efter alla steg (4 WebSearch-kontroller: Dalexo Group, MoveCare, Jaffo Bygg, Gratts 2020 – inga allabolag/largestcompanies-adresser), 1 över gränsen: Hic CONSTRUCTION Sydost AB (167 Mkr) som redan finns i companies.json. Inga nya bolag, inga analyser."
+  },
+  {
     "at": "2026-12-02 11:47",
     "task": "vd-rapport",
     "result": "ok",
