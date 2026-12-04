@@ -1,5 +1,14 @@
 [
   {
+    "at": "2026-12-04 07:12",
+    "task": "screening",
+    "result": "ok",
+    "new_companies": 1,
+    "pages_read": 3,
+    "denied": [],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch 'konkurslistan.se konkurser' -> https://www.konkurslistan.se/ -> två web-fetch-uppdrag (A: 1–50, B: 51–100) via 'Sök konkurser' -> /alla-konkurser; inga nekanden. Granskade 100 konkurser, alla ordagrant. 5 WebSearch-kontroller för omsättning (VF3, Ala Plastic Recycling, ONUS Service, Dalexo Group; ingen allabolag/largestcompanies-adress gavs för bolagen). 34 saknade omsättning efter alla steg (incl. holding/föreningar), 65 under 50 Mkr, 1 över: VF3 Kommanditbolag (61,7 Mkr) – ny. Analyserad: VF3 (AI-poäng 7,8, skal utan inkråm, payback ingen, rekommendation avför). Analysagenten hade 2 klient-fel (eniro.se x2, hemnet.se)."
+  },
+  {
     "at": "2026-12-03 07:12",
     "task": "screening",
     "result": "ok",

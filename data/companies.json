@@ -287,5 +287,47 @@
     "updated": "2026-12-02",
     "updated_by": "researchchef",
     "notes": "Analys 2026-12-02: AI-poäng 5,8/20 (adoption 3: vanliga affärssystem; eff 3: kalkyl/ÄTA/KMA men kärnan är fysiskt bygge; rev 1: kunderna köper byggnader; snabbhet 2: offentlig upphandling avgörs på pris; köpbarhet 1: kontrakt, ramavtal, personal och varumärke följer inte med). Omsättning 2023 13,9 Mkr (förkortat år), 2024 81,0 Mkr (rörelseresultat 1,7 Mkr, 17 anst.; ÅR 2024 via api.risika.dk), 2025 167,2 Mkr (årets resultat 770 tkr; Syna, hämtad 2026-12-02). Funnelfeedrs 81 Mkr gäller 2024. Rörelseresultat 2025 ej hittat. Ingår i koncern; varumärket Hic Construction hör troligen till koncernbolaget Hic CONSTRUCTION AB 559256-8579 (ej i konkurs enligt tillgängliga källor). Konkurs 2026-11-30, Jönköpings tingsrätt enligt konkurslistan (avviker från Växjö, kontrollera). Förvaltare Henrik Snellman, Avant Advokater; ingen budfrist (avantadvokater.se/konkursanbud 2026-12-02), konkurslistan visar 'Försäljning pågår'. Boet: 8 fordon (mest släp), inga varumärken eller fastigheter. Estimated: true för marginal 2025 (~1 %), marginal efter AI (3 %), köppris (1 Mkr), uppsida och vinst; uppsidan förutsätter full volym, med 30 % kvar ca 5 Mkr. Rörelsekapitalbehov 15–25 Mkr plus garantier. Rekommendation: avför."
+  },
+  {
+    "id": "9697851922",
+    "name": "VF3 Kommanditbolag",
+    "industry": "Fastighetsförmedling (skal/faktureringsfordon i Croisette-koncernen)",
+    "city": "Malmö",
+    "revenue_ksek": 61695,
+    "employees": 0,
+    "bankruptcy_date": "2026-12-02",
+    "source_url": "https://www.konkurslistan.se/konkurser/9697851922",
+    "ai_adoption": 3,
+    "ai_efficiency": 3,
+    "ai_revenue": 2,
+    "ai_speed": 3,
+    "buyability": 1,
+    "ai_levers": [
+      "AI-genererade objektsbeskrivningar och annonser",
+      "AI-svar och bokning på värderingsförfrågningar dygnet runt",
+      "Automatisk spekulant- och budgivningsuppföljning",
+      "KYC/penningtvättskontroll och kontraktsutkast",
+      "Automatisk provisionsavräkning mellan KB, AB och mäklare"
+    ],
+    "upside_msek": 0,
+    "est_price_msek": null,
+    "est_profit_msek": 0,
+    "trustee": {
+      "name": "Aleksandra Vuksanović",
+      "firm": "Ackordscentralen Syd AB",
+      "phone": "010-151 60 59",
+      "email": "aleksandra.vuksanovic@ackordscentralen.se",
+      "source": "https://ackordscentralen.se/en/about/team/aleksandra-vuksanovic (hämtad 2026-12-04); förvaltaruppdrag enligt https://www.konkurslistan.se/konkurser/9697851922"
+    },
+    "bid_deadline": null,
+    "analysis": "docs/companies/9697851922.md",
+    "status": "granskas",
+    "outcome": null,
+    "found_by": "screening",
+    "assigned_to": "vd",
+    "added": "2026-12-04",
+    "updated": "2026-12-04",
+    "updated_by": "analys",
+    "notes": "Preliminärt (screening): AI-poäng 11–12 på branschen (fastighetsförmedling), omsättning 61 695 tkr enligt konkurslistans lista 2026-12-04. Analys 2026-12-04: AI-poäng 7,8/20 (adoption 3, eff 3, rev 2, snabbhet 3, köpbarhet 1). KB:et har 0 anställda (Allabolag) och resultat efter finansiella poster över omsättningen (62 891 tkr; konkurslistan) – ser ut som fakturerings-/resultatfördelningsfordon; kostnaderna ligger troligen i systerbolaget VF Malmö AB (23–27 Mkr omsättning 2024–25, 33 anst., under 50 Mkr-gränsen). Mäklarrörelsen Våningen & Villan såldes till Courtier 2026-09-01. Räkenskapsår för 61,7 Mkr okänt; KB-bokslut ej hittat. Estimated: true för tolkningen som fordon. Ingen budfrist hittad. Rekommendation: avför (inget inkråm att köpa, payback ingen); VD beslutar. Konkursdatum 2026-12-02 enligt listan."
   }
 ]
