@@ -1,5 +1,14 @@
 [
   {
+    "at": "2026-12-07 07:12",
+    "task": "screening",
+    "result": "ok",
+    "new_companies": 0,
+    "pages_read": 2,
+    "denied": [],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch 'konkurslistan.se konkurser' -> https://www.konkurslistan.se/ -> två web-fetch-uppdrag (A: 1–50, B: 51–100) via 'Sök konkurser' -> /alla-konkurser; inga nekanden. Granskade 100 konkurser, alla ordagrant. 8 WebSearch-kontroller för omsättning (ONUS Service, Mykos Rental, Speransa Assistans Stockholm, TPG Produktion, Secdoor Security, Procul, Eventprojekt i Sverige, ProFuture Sweden); ingen allabolag/largestcompanies-adress gavs för något av bolagen. 27 saknade omsättning efter alla steg (inkl. holding/föreningar), 72 under 50 Mkr (störst LaVita Assistans AB 45,7 Mkr), 1 över gränsen: VF3 Kommanditbolag (61,7 Mkr) som redan finns i companies.json. Inga nya bolag, inga analyser."
+  },
+  {
     "at": "2026-12-04 07:12",
     "task": "screening",
     "result": "ok",
