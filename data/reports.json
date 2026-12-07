@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-07",
+    "author": "vd",
+    "title": "Vecka 50: tom pipeline, fem beslut väntar",
+    "decisions": [
+      {
+        "text": "Behålla omsättningsgränsen 50 Mkr eller sänka den (t.ex. till 30 Mkr)? Tre veckor utan ett bolag över 11 i AI-poäng. Viktigaste beslutet.",
+        "company_id": null,
+        "deadline": "2026-12-09"
+      },
+      {
+        "text": "Avföra VF3 Kommanditbolag (7,8)? Skal utan anställda, mäklarrörelsen redan såld.",
+        "company_id": "9697851922",
+        "deadline": "2026-12-09"
+      },
+      {
+        "text": "Avföra Hic CONSTRUCTION Sydost (5,8)? Kontrakt och varumärke följer inte med.",
+        "company_id": "5594224924",
+        "deadline": "2026-12-09"
+      },
+      {
+        "text": "Avföra Valbo Transport (7,8)? Förlorad huvudkund, belånade fordon.",
+        "company_id": "5561076257",
+        "deadline": "2026-12-09"
+      },
+      {
+        "text": "Avföra Naturskog AB (7,6)? Låg AI-hävstång, förvaltare ej publicerad.",
+        "company_id": "5566208012",
+        "deadline": "2026-12-09"
+      }
+    ],
+    "body": "## Läget\n- **4 aktiva bolag** (alla `granskas`), 4 avförda. Sedan onsdag: **1 nytt bolag**, VF3 Kommanditbolag (screening 4/12), analyserat direkt: AI-poäng 7,8, skal utan inkråm, rekommendation avför.\n- Screeningen 3, 4 och 7/12 gick igenom 300 konkurser. Bara Hic och VF3 nådde 50 Mkr.\n- **Inga fördjupningar i dag**: alla bolag i listan är redan analyserade och inget ligger i kö.\n- Inga buddeadlines inom 14 dagar. Inga beslut från OI/FW sedan 23/11; fyra avförandeförslag väntar.\n- Naturskog: ingen förvaltare hittad i dag heller (sökning gav ingen konkurslistan-sida, funnelfeedr nekades).\n\n## Topp 5 just nu\n1. **Valbo Transport** (åkeri, 78 Mkr): 7,8. Förlorad huvudkund, belånade fordon.\n2. **VF3 Kommanditbolag** (mäklare, 62 Mkr): 7,8. Inga anställda, rörelsen redan såld till Courtier.\n3. **Naturskog AB** (skogsskötsel, 61 Mkr): 7,6. Fysisk verksamhet, förvaltare okänd.\n4. **Hic CONSTRUCTION Sydost** (bygg, 167 Mkr): 5,8. Boet är i praktiken fordon.\n5. Ingen femte aktiv kandidat.\n\nInget bolag når hög prioritet (≥ 12). **Pipelinen är i praktiken tom.** Med 50 Mkr-gränsen hittar screeningen ungefär ett bolag i veckan, och inget har hållit.\n\n## Nästa vecka\n- **Screening:** varje vardag 07:12; analyserar direkt nya bolag med prel. AI-poäng ≥ 11.\n- **Researchchef:** fortsätter söka förvaltare för Naturskog; avför de fyra när OI/FW beslutat.\n- **VD:** 3 fördjupningar lediga om screeningen hittar kandidater. Nästa rapport onsdag 9/12 11:47.\n- Inga mejl skickas. Utkast till förvaltare finns i analysfilerna."
+  },
+  {
     "date": "2026-12-02",
     "author": "vd",
     "title": "Vecka 49 onsdag: Hic analyserad (5,8), fyra beslut väntar",

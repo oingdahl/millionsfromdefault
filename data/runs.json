@@ -1,5 +1,19 @@
 [
   {
+    "at": "2026-12-07 07:43",
+    "task": "vd-rapport",
+    "result": "delvis",
+    "new_companies": 0,
+    "pages_read": 0,
+    "denied": [
+      {
+        "url": "https://companies.funnelfeedr.com/sv/company/se/naturskog-ab-5566208012",
+        "error": "PROVENANCE_REQUIRED (omdirigering från https://funnelfeedr.com/sv/company/se/naturskog-ab-5566208012, HTTP 302; behörighetsfrågan obesvarad)"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Inga fördjupningar: alla 8 bolag redan analyserade, inget i kö. 3 WebSearch (Naturskog förvaltare, Valbo försäljning) gav inget nytt; web-fetch av funnelfeedr för Naturskog nekades efter omdirigering. Rapport vecka 50 skriven med fem beslut."
+  },
+  {
     "at": "2026-12-07 07:12",
     "task": "screening",
     "result": "ok",
