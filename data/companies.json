@@ -33,14 +33,14 @@
     },
     "bid_deadline": null,
     "analysis": "docs/companies/5561076257.md",
-    "status": "granskas",
-    "outcome": null,
+    "status": "avslutad",
+    "outcome": "avfört",
     "found_by": "screening",
-    "assigned_to": "analys",
+    "assigned_to": null,
     "added": "2026-11-23",
-    "updated": "2026-11-23",
+    "updated": "2026-12-08",
     "updated_by": "researchchef",
-    "notes": "AI-poäng 7,8/20 (ny modell 2026-11-23): eff 3, adoption 3, rev 1; snabbhet 3; köpbarhet 2: huvudkunden förlorad, trafiktillstånd följer inte med, fordon kan vara pantsatta. Livsmedelsåkeri i Gävle (kyl, frys, torrt), grundat 1966. Nettoomsättning 82 922/76 806/78 078 tkr och rörelseresultat 982/−1 795/−4 845 tkr för 2023/2024/2025 (Allabolag bokslut, hämtad 2026-11-23); 47 anställda (konkurslistan.se). Årsredovisnings-PDF:er ej lästa (automatisk nedladdning blockerad). Konkurs 2026-11-11, Sundsvalls tingsrätt, egen ansökan; orsak: förlorat stort Frigoscandia-uppdrag och flera års förluster (Carup.se och Ekonomibladet 2026-11-12, med GD som källa). Anmärkning 2024: skatter/avgifter ej korrekt skötta (Allabolag). 36–40 fordon, bokfört 30 Mkr, troligen belånade (ej verifierat). Trafiktillstånd följer inte med. Systerbolaget Metab inte i konkurs. Ingen annonserad försäljning per 2026-11-23 (abersten.com, konkurslistan.se). Adoption 3: Opter TMS infört 2024 (opter.com). Potential 3: planering, order och fakturering, men kostnaderna är främst förare, diesel och fordon. Uppsida −5 Mkr = 4 % EBIT på 60 Mkr bas × 4 − köppris 15 Mkr (spann −5 till +9 Mkr); estimated: true. Rekommendation: avvakta, lutar åt avför. Se docs/companies/5561076257.md."
+    "notes": "AI-poäng 7,8/20 (ny modell 2026-11-23): eff 3, adoption 3, rev 1; snabbhet 3; köpbarhet 2: huvudkunden förlorad, trafiktillstånd följer inte med, fordon kan vara pantsatta. Livsmedelsåkeri i Gävle (kyl, frys, torrt), grundat 1966. Nettoomsättning 82 922/76 806/78 078 tkr och rörelseresultat 982/−1 795/−4 845 tkr för 2023/2024/2025 (Allabolag bokslut, hämtad 2026-11-23); 47 anställda (konkurslistan.se). Årsredovisnings-PDF:er ej lästa (automatisk nedladdning blockerad). Konkurs 2026-11-11, Sundsvalls tingsrätt, egen ansökan; orsak: förlorat stort Frigoscandia-uppdrag och flera års förluster (Carup.se och Ekonomibladet 2026-11-12, med GD som källa). Anmärkning 2024: skatter/avgifter ej korrekt skötta (Allabolag). 36–40 fordon, bokfört 30 Mkr, troligen belånade (ej verifierat). Trafiktillstånd följer inte med. Systerbolaget Metab inte i konkurs. Ingen annonserad försäljning per 2026-11-23 (abersten.com, konkurslistan.se). Adoption 3: Opter TMS infört 2024 (opter.com). Potential 3: planering, order och fakturering, men kostnaderna är främst förare, diesel och fordon. Uppsida −5 Mkr = 4 % EBIT på 60 Mkr bas × 4 − köppris 15 Mkr (spann −5 till +9 Mkr); estimated: true. Rekommendation: avvakta, lutar åt avför. Se docs/companies/5561076257.md. Ägarbeslut 2026-12-08 (svar på VD-rapport vecka 50): avför."
   },
   {
     "id": "5564333416",
@@ -200,9 +200,9 @@
     "found_by": "screening",
     "assigned_to": "analys",
     "added": "2026-11-25",
-    "updated": "2026-11-28",
+    "updated": "2026-12-08",
     "updated_by": "researchchef",
-    "notes": "AI-poäng 7,6/20: adoption 2 (uppskattning), eff 2 (kostnaden är skogsarbete och maskiner), rev 2 (skogsbruksplan/skadebevakning men starka konkurrenter), snabbhet 2, köpbarhet 2 (egen konkursansökan, kundavtal personliga). Skogsskötsel i Vallentuna, grundat 2002, moderbolag Restra Group AB. Nettoomsättning 68 899/69 604/61 473 tkr 2022/2023/2024; resultat före skatt/efter finansnetto 1 470/5 592/98 tkr (largestcompanies.com 2022–23, allabolag.se 2024, hämtade 2026-11-28). 40 anställda (Allabolag, år ej angivet). Konkurs inledd 2026-11-23 (Allabolag) efter egen ansökan vid Attunda tingsrätt 2026-11-20 (naturskog.se). Systerbolaget Naturskog Biofuel AB omfattas inte. Förvaltare ej publicerad per 2026-11-28. Uppsida ~7 Mkr = 4 % marginal på 61,5 Mkr × 4 − köppris 3 Mkr (spann −3 till +10); estimated: true. Rekommendation: avför. Se docs/companies/5566208012.md."
+    "notes": "AI-poäng 7,6/20: adoption 2 (uppskattning), eff 2 (kostnaden är skogsarbete och maskiner), rev 2 (skogsbruksplan/skadebevakning men starka konkurrenter), snabbhet 2, köpbarhet 2 (egen konkursansökan, kundavtal personliga). Skogsskötsel i Vallentuna, grundat 2002, moderbolag Restra Group AB. Nettoomsättning 68 899/69 604/61 473 tkr 2022/2023/2024; resultat före skatt/efter finansnetto 1 470/5 592/98 tkr (largestcompanies.com 2022–23, allabolag.se 2024, hämtade 2026-11-28). 40 anställda (Allabolag, år ej angivet). Konkurs inledd 2026-11-23 (Allabolag) efter egen ansökan vid Attunda tingsrätt 2026-11-20 (naturskog.se). Systerbolaget Naturskog Biofuel AB omfattas inte. Förvaltare ej publicerad per 2026-11-28. Uppsida ~7 Mkr = 4 % marginal på 61,5 Mkr × 4 − köppris 3 Mkr (spann −3 till +10); estimated: true. Rekommendation: avför. Se docs/companies/5566208012.md. Ägarbeslut 2026-12-08 (svar på VD-rapport vecka 50): behåll i pipelinen."
   },
   {
     "id": "5563726065",
@@ -279,14 +279,14 @@
     },
     "bid_deadline": null,
     "analysis": "docs/companies/5594224924.md",
-    "status": "granskas",
-    "outcome": null,
+    "status": "avslutad",
+    "outcome": "avfört",
     "found_by": "screening",
-    "assigned_to": "vd",
+    "assigned_to": null,
     "added": "2026-12-02",
-    "updated": "2026-12-02",
+    "updated": "2026-12-08",
     "updated_by": "researchchef",
-    "notes": "Analys 2026-12-02: AI-poäng 5,8/20 (adoption 3: vanliga affärssystem; eff 3: kalkyl/ÄTA/KMA men kärnan är fysiskt bygge; rev 1: kunderna köper byggnader; snabbhet 2: offentlig upphandling avgörs på pris; köpbarhet 1: kontrakt, ramavtal, personal och varumärke följer inte med). Omsättning 2023 13,9 Mkr (förkortat år), 2024 81,0 Mkr (rörelseresultat 1,7 Mkr, 17 anst.; ÅR 2024 via api.risika.dk), 2025 167,2 Mkr (årets resultat 770 tkr; Syna, hämtad 2026-12-02). Funnelfeedrs 81 Mkr gäller 2024. Rörelseresultat 2025 ej hittat. Ingår i koncern; varumärket Hic Construction hör troligen till koncernbolaget Hic CONSTRUCTION AB 559256-8579 (ej i konkurs enligt tillgängliga källor). Konkurs 2026-11-30, Jönköpings tingsrätt enligt konkurslistan (avviker från Växjö, kontrollera). Förvaltare Henrik Snellman, Avant Advokater; ingen budfrist (avantadvokater.se/konkursanbud 2026-12-02), konkurslistan visar 'Försäljning pågår'. Boet: 8 fordon (mest släp), inga varumärken eller fastigheter. Estimated: true för marginal 2025 (~1 %), marginal efter AI (3 %), köppris (1 Mkr), uppsida och vinst; uppsidan förutsätter full volym, med 30 % kvar ca 5 Mkr. Rörelsekapitalbehov 15–25 Mkr plus garantier. Rekommendation: avför."
+    "notes": "Analys 2026-12-02: AI-poäng 5,8/20 (adoption 3: vanliga affärssystem; eff 3: kalkyl/ÄTA/KMA men kärnan är fysiskt bygge; rev 1: kunderna köper byggnader; snabbhet 2: offentlig upphandling avgörs på pris; köpbarhet 1: kontrakt, ramavtal, personal och varumärke följer inte med). Omsättning 2023 13,9 Mkr (förkortat år), 2024 81,0 Mkr (rörelseresultat 1,7 Mkr, 17 anst.; ÅR 2024 via api.risika.dk), 2025 167,2 Mkr (årets resultat 770 tkr; Syna, hämtad 2026-12-02). Funnelfeedrs 81 Mkr gäller 2024. Rörelseresultat 2025 ej hittat. Ingår i koncern; varumärket Hic Construction hör troligen till koncernbolaget Hic CONSTRUCTION AB 559256-8579 (ej i konkurs enligt tillgängliga källor). Konkurs 2026-11-30, Jönköpings tingsrätt enligt konkurslistan (avviker från Växjö, kontrollera). Förvaltare Henrik Snellman, Avant Advokater; ingen budfrist (avantadvokater.se/konkursanbud 2026-12-02), konkurslistan visar 'Försäljning pågår'. Boet: 8 fordon (mest släp), inga varumärken eller fastigheter. Estimated: true för marginal 2025 (~1 %), marginal efter AI (3 %), köppris (1 Mkr), uppsida och vinst; uppsidan förutsätter full volym, med 30 % kvar ca 5 Mkr. Rörelsekapitalbehov 15–25 Mkr plus garantier. Rekommendation: avför. Ägarbeslut 2026-12-08 (svar på VD-rapport vecka 50): avför."
   },
   {
     "id": "9697851922",
@@ -321,13 +321,13 @@
     },
     "bid_deadline": null,
     "analysis": "docs/companies/9697851922.md",
-    "status": "granskas",
-    "outcome": null,
+    "status": "avslutad",
+    "outcome": "avfört",
     "found_by": "screening",
-    "assigned_to": "vd",
+    "assigned_to": null,
     "added": "2026-12-04",
-    "updated": "2026-12-04",
-    "updated_by": "analys",
-    "notes": "Preliminärt (screening): AI-poäng 11–12 på branschen (fastighetsförmedling), omsättning 61 695 tkr enligt konkurslistans lista 2026-12-04. Analys 2026-12-04: AI-poäng 7,8/20 (adoption 3, eff 3, rev 2, snabbhet 3, köpbarhet 1). KB:et har 0 anställda (Allabolag) och resultat efter finansiella poster över omsättningen (62 891 tkr; konkurslistan) – ser ut som fakturerings-/resultatfördelningsfordon; kostnaderna ligger troligen i systerbolaget VF Malmö AB (23–27 Mkr omsättning 2024–25, 33 anst., under 50 Mkr-gränsen). Mäklarrörelsen Våningen & Villan såldes till Courtier 2026-09-01. Räkenskapsår för 61,7 Mkr okänt; KB-bokslut ej hittat. Estimated: true för tolkningen som fordon. Ingen budfrist hittad. Rekommendation: avför (inget inkråm att köpa, payback ingen); VD beslutar. Konkursdatum 2026-12-02 enligt listan."
+    "updated": "2026-12-08",
+    "updated_by": "researchchef",
+    "notes": "Preliminärt (screening): AI-poäng 11–12 på branschen (fastighetsförmedling), omsättning 61 695 tkr enligt konkurslistans lista 2026-12-04. Analys 2026-12-04: AI-poäng 7,8/20 (adoption 3, eff 3, rev 2, snabbhet 3, köpbarhet 1). KB:et har 0 anställda (Allabolag) och resultat efter finansiella poster över omsättningen (62 891 tkr; konkurslistan) – ser ut som fakturerings-/resultatfördelningsfordon; kostnaderna ligger troligen i systerbolaget VF Malmö AB (23–27 Mkr omsättning 2024–25, 33 anst., under 50 Mkr-gränsen). Mäklarrörelsen Våningen & Villan såldes till Courtier 2026-09-01. Räkenskapsår för 61,7 Mkr okänt; KB-bokslut ej hittat. Estimated: true för tolkningen som fordon. Ingen budfrist hittad. Rekommendation: avför (inget inkråm att köpa, payback ingen); VD beslutar. Konkursdatum 2026-12-02 enligt listan. Ägarbeslut 2026-12-08 (svar på VD-rapport vecka 50): avför."
   }
 ]
