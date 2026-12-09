@@ -1,5 +1,14 @@
 [
   {
+    "at": "2026-12-09 07:12",
+    "task": "screening",
+    "result": "ok",
+    "new_companies": 1,
+    "pages_read": 2,
+    "denied": [],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch 'konkurslistan.se konkurser' -> https://www.konkurslistan.se/ -> två web-fetch-uppdrag (A: 1–50, B: 51–100) via /alla-konkurser; inga nekanden. Granskade 100 konkurser ordagrant. 8 WebSearch-kontroller för omsättning (Mykos Rental, Mykos Bygg och Platt, Murre Hellstens Bygg, B Nilsson & Co Golv och Badrum, Way2Go, Olssons Lackering, Secdoor Security, MI-Com); ingen allabolag/largestcompanies-adress för något av dem. Efter alla steg saknade ca 30 konkurser omsättning (lades inte in); 1 bolag ≥50 Mkr (MI-Com Sweden, 53,5 Mkr, prel. poäng 8,4); övriga med känd omsättning (ca 55) under 50 Mkr. Inga analyser (inget bolag ≥11)."
+  },
+  {
     "at": "2026-12-08 07:12",
     "task": "screening",
     "result": "ok",
