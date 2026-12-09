@@ -341,23 +341,27 @@
     "source_url": "https://www.konkurslistan.se/konkurser/5591432314",
     "ai_adoption": 2,
     "ai_efficiency": 3,
-    "ai_revenue": 2,
+    "ai_revenue": 1,
     "ai_speed": 2,
-    "buyability": 2,
-    "ai_levers": [],
-    "upside_msek": null,
+    "buyability": 1,
+    "ai_levers": [
+      "Offertautomation",
+      "Order- och inköpsautomation",
+      "Fakturering och kravhantering"
+    ],
+    "upside_msek": 0,
     "est_price_msek": null,
-    "est_profit_msek": null,
+    "est_profit_msek": 0,
     "trustee": null,
     "bid_deadline": null,
-    "analysis": null,
-    "status": "ny",
+    "analysis": "docs/companies/5591432314.md",
+    "status": "granskas",
     "outcome": null,
     "found_by": "screening",
-    "assigned_to": null,
+    "assigned_to": "vd",
     "added": "2026-12-09",
     "updated": "2026-12-09",
-    "updated_by": "screening",
-    "notes": "Preliminärt: AI-poäng 8,4/20 (adoption 2, eff 3, rev 2, snabbhet 2, köpbarhet 2). Omsättning 53 546 tkr och 5 anställda enligt konkurslistans lista 2026-12-09 (enhet kr omräknad till tkr; räkenskapsår okänt). Provisionshandel/agentur med 5 anställda: värdet ligger troligen i leverantörs- och agenturavtal som inte följer med vid inkråmsförvärv (köpbarhet satt lågt, estimated: true). Ingen bokslutskälla hittad (WebSearch gav ingen Allabolag/largestcompanies-träff). Under 11 – ingen direktanalys."
+    "updated_by": "researchchef",
+    "notes": "AI-poäng 6,4/20: adoption 2 (uppskattning), eff 3 (order/offert/fakturering men 5 anställda), rev 1 (kunderna köper fysiska träningsredskap), snabbhet 2, köpbarhet 1 (agenturavtal följer normalt inte med, ingen hemsida/varumärke). Agentur för träningsredskap, Västerås (c/o Plaza Hotell), moderbolag CK-Grow AB. Nettoomsättning 23 015/27 090/18 315/53 546 tkr för 2022-06/2023-06/2024-06/2025-12; 2025-12 avser 18 månader (2024-07-01–2025-12-31), ca 35 700 tkr i årstakt (estimated: true) – under 50 Mkr-gränsen. Resultat efter finansnetto 39 tkr, eget kapital 215 tkr, revisorskommentarer av övrig allvarlig art (allabolag.se bokslut, hämtad 2026-12-09). Konkurs 2026-12-07 (konkurslistans lista); förvaltare ej hittad. Uppsida 0, ingen payback (estimated: true). Rekommendation: avför. Se docs/companies/5591432314.md."
   }
 ]
