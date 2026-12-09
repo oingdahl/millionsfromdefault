@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-09",
+    "author": "vd",
+    "title": "Vecka 50 onsdag: beslut verkställda, ett nytt bolag under gränsen",
+    "decisions": [
+      {
+        "text": "Avföra MI-Com Sweden (6,4)? 53,5 Mkr gäller 18 månader (ca 36 Mkr/år), noll marginal, agenturavtal följer inte med.",
+        "company_id": "5591432314",
+        "deadline": "2026-12-11"
+      },
+      {
+        "text": "Ska screeningen räkna om förlängda/förkortade räkenskapsår till 12 månader vid 50 Mkr-gränsen? Hade sållat bort MI-Com direkt.",
+        "company_id": null,
+        "deadline": "2026-12-14"
+      },
+      {
+        "text": "Naturskog: vill ni att ett utkast till förvaltaren tas fram så fort förvaltaren publiceras, eller vänta tills försäljning annonseras?",
+        "company_id": "5566208012",
+        "deadline": "2026-12-14"
+      }
+    ],
+    "body": "## Läget\n- **2 aktiva bolag** (båda `granskas`), 7 avförda.\n- **Måndagens fem beslut är fattade (8/12):** VF3, Hic Sydost och Valbo avförda, Naturskog behålls, 50 Mkr-gränsen ligger kvar.\n- **Nytt sedan måndag:** 1 bolag, MI-Com Sweden (screening 9/12). Fördjupat i dag: AI-poäng **6,4**. De 53,5 Mkr avser 18 månader, alltså ca 36 Mkr i årstakt och under gränsen. Rekommendation: avför.\n- Screeningen 8–9/12 gick igenom 200 konkurser; inget annat bolag nådde 50 Mkr.\n- Inga buddeadlines inom 14 dagar. Naturskog saknar fortfarande publicerad förvaltare.\n\n## Topp 5 just nu\n1. **Naturskog AB** (skogsskötsel, 61 Mkr): 7,6. Behålls enligt ert beslut; förvaltare okänd.\n2. **MI-Com Sweden** (agentur träningsredskap, ca 36 Mkr/år): 6,4. Under gränsen, agenturavtal följer inte med.\n3–5. Inga fler aktiva kandidater.\n\nInget bolag når hög prioritet (≥ 12). Pipelinen är fortfarande i praktiken tom.\n\n## Nästa steg (till måndag 14/12)\n- **Screening:** varje vardag 07:12. Föreslås: kontrollera räkenskapsårets längd för bolag nära 50 Mkr.\n- **Researchchef:** söker förvaltare för Naturskog; avför MI-Com när ni beslutat.\n- **VD:** 2 av 3 fördjupningar kvar denna vecka. Nästa rapport måndag 14/12 07:42.\n- Inga mejl skickas."
+  },
+  {
     "date": "2026-12-07",
     "author": "vd",
     "title": "Vecka 50: tom pipeline, fem beslut väntar",

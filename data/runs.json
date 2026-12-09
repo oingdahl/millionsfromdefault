@@ -1,5 +1,19 @@
 [
   {
+    "at": "2026-12-09 11:47",
+    "task": "vd-rapport",
+    "result": "delvis",
+    "new_companies": 0,
+    "pages_read": 3,
+    "denied": [
+      {
+        "url": "https://www.konkurslistan.se/konkurser/5591432314",
+        "error": "PROVENANCE_REQUIRED (adressen kom från repots source_url, inte från WebSearch i körningen)"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. 7 WebSearch; 3 Allabolag-sidor lästa (översikt, koncern, bokslut) för MI-Com Sweden, konkurslistans bolagssida nekades. Fördjupning av MI-Com: AI-poäng 6,4, 18-månadersår (ca 36 Mkr/år), rekommendation avför. Rapport med tre beslut skriven."
+  },
+  {
     "at": "2026-12-09 07:12",
     "task": "screening",
     "result": "ok",
