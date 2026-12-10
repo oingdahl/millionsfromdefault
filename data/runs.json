@@ -1,5 +1,14 @@
 [
   {
+    "at": "2026-12-10 07:12",
+    "task": "screening",
+    "result": "ok",
+    "new_companies": 1,
+    "pages_read": 2,
+    "denied": [],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch 'konkurslistan.se konkurser' -> https://www.konkurslistan.se/ -> två web-fetch-uppdrag (A: 1–50, B: 51–100); B kunde bara läsa post 51–72 (texten avklippt), så 72 konkurser granskades ordagrant. 8 WebSearch-kontroller för omsättning (Varmi Scandinavia, Ladybird, Preveda, Swefi Bygg, Atek Taxi Bud, Direktentreprenad och Måleri, Sweden Science Square, Creator Projekt) + 1 hämtning av allabolag (Direktentreprenad: 0 kr, 2024-06) och 1 av syna (Creator Projekt: inga data bakom betalvägg); inga andra adresser hittades. Efter alla steg saknade ca 33 konkurser omsättning (lades inte in); 1 bolag ≥50 Mkr (Creator Projekt AB, 164,9 Mkr, prel. poäng 8,4); övriga med känd omsättning under 50 Mkr. Inga analyser (ingen poäng ≥ 11)."
+  },
+  {
     "at": "2026-12-09 11:47",
     "task": "vd-rapport",
     "result": "delvis",

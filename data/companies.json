@@ -363,5 +363,38 @@
     "updated": "2026-12-09",
     "updated_by": "researchchef",
     "notes": "AI-poäng 6,4/20: adoption 2 (uppskattning), eff 3 (order/offert/fakturering men 5 anställda), rev 1 (kunderna köper fysiska träningsredskap), snabbhet 2, köpbarhet 1 (agenturavtal följer normalt inte med, ingen hemsida/varumärke). Agentur för träningsredskap, Västerås (c/o Plaza Hotell), moderbolag CK-Grow AB. Nettoomsättning 23 015/27 090/18 315/53 546 tkr för 2022-06/2023-06/2024-06/2025-12; 2025-12 avser 18 månader (2024-07-01–2025-12-31), ca 35 700 tkr i årstakt (estimated: true) – under 50 Mkr-gränsen. Resultat efter finansnetto 39 tkr, eget kapital 215 tkr, revisorskommentarer av övrig allvarlig art (allabolag.se bokslut, hämtad 2026-12-09). Konkurs 2026-12-07 (konkurslistans lista); förvaltare ej hittad. Uppsida 0, ingen payback (estimated: true). Rekommendation: avför. Se docs/companies/5591432314.md."
+  },
+  {
+    "id": "5591353163",
+    "name": "Creator Projekt AB",
+    "industry": "Teknisk konsultverksamhet inom bygg- och anläggningsteknik (SNI 71121)",
+    "city": "Solna",
+    "revenue_ksek": 164928,
+    "employees": 8,
+    "bankruptcy_date": "2026-12-08",
+    "source_url": "https://www.konkurslistan.se/konkurser/5591353163",
+    "ai_adoption": 2,
+    "ai_efficiency": 3,
+    "ai_revenue": 2,
+    "ai_speed": 2,
+    "buyability": 2,
+    "ai_levers": [
+      "Offert- och anbudsautomation",
+      "Projektadministration och fakturering"
+    ],
+    "upside_msek": null,
+    "est_price_msek": null,
+    "est_profit_msek": null,
+    "trustee": null,
+    "bid_deadline": null,
+    "analysis": null,
+    "status": "ny",
+    "outcome": null,
+    "found_by": "screening",
+    "assigned_to": null,
+    "added": "2026-12-10",
+    "updated": "2026-12-10",
+    "updated_by": "researchchef",
+    "notes": "Preliminärt: AI-poäng 8,4/20 (adoption 2, eff 3, rev 2, snabbhet 2, köpbarhet 2; alla poäng uppskattade, estimated: true). Omsättning 164 928 000 kr och 8 anställda enligt konkurslistan.se (listposten, hämtad 2026-12-10); ej verifierad mot bokslut – 165 Mkr på 8 anställda tyder på vidarefakturerade underentreprenörskostnader, kontrollera period/bokslut vid fördjupning. Konkurs 2026-12-08. Köpbarhet låg: konsultbolag där värdet sitter i personer och projektavtal. Under AI-poäng 11, ingen direktanalys."
   }
 ]
