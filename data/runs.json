@@ -1,5 +1,14 @@
 [
   {
+    "at": "2026-12-11 07:12",
+    "task": "screening",
+    "result": "delvis",
+    "new_companies": 0,
+    "pages_read": 2,
+    "denied": [],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch 'konkurslistan.se konkurser' -> https://www.konkurslistan.se/ -> två web-fetch-uppdrag (A: 1–50 ordagrant; B: 51–72 ordagrant, 73–100 bara modellsammanfattning pga avkapad sida, ej verifierade). 100 konkurser granskades (72 ordagrant). 8 WebSearch-kontroller för omsättning (Thealth Sverige, BLNQ, Amirat Stockholm, 7 District Cosmetics, P&P Gruppen, APL Right Solution, Dilara Invest, Urban Commerce): inga allabolag/largestcompanies-adresser i träffarna (bara hoppa-över-sajter), inga hämtningar. Ca 35 konkurser saknade omsättning efter alla steg (lades inte in). Ca 55 hade känd omsättning under 50 Mkr (störst Loarius 22,6 Mkr). Enda bolaget ≥50 Mkr var Creator Projekt AB (164,9 Mkr), redan inlagt. Inga nya bolag, inga analyser."
+  },
+  {
     "at": "2026-12-10 07:12",
     "task": "screening",
     "result": "ok",
