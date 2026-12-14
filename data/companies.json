@@ -377,24 +377,25 @@
     "ai_efficiency": 3,
     "ai_revenue": 2,
     "ai_speed": 2,
-    "buyability": 2,
+    "buyability": 1,
     "ai_levers": [
-      "Offert- och anbudsautomation",
-      "Projektadministration och fakturering"
+      "Kalkyl och anbud",
+      "Projektdokumentation",
+      "Konsultmatchning"
     ],
-    "upside_msek": null,
+    "upside_msek": 0,
     "est_price_msek": null,
-    "est_profit_msek": null,
+    "est_profit_msek": 0,
     "trustee": null,
     "bid_deadline": null,
-    "analysis": null,
-    "status": "ny",
+    "analysis": "docs/companies/5591353163.md",
+    "status": "granskas",
     "outcome": null,
     "found_by": "screening",
-    "assigned_to": null,
+    "assigned_to": "vd",
     "added": "2026-12-10",
-    "updated": "2026-12-10",
+    "updated": "2026-12-14",
     "updated_by": "researchchef",
-    "notes": "Preliminärt: AI-poäng 8,4/20 (adoption 2, eff 3, rev 2, snabbhet 2, köpbarhet 2; alla poäng uppskattade, estimated: true). Omsättning 164 928 000 kr och 8 anställda enligt konkurslistan.se (listposten, hämtad 2026-12-10); ej verifierad mot bokslut – 165 Mkr på 8 anställda tyder på vidarefakturerade underentreprenörskostnader, kontrollera period/bokslut vid fördjupning. Konkurs 2026-12-08. Köpbarhet låg: konsultbolag där värdet sitter i personer och projektavtal. Under AI-poäng 11, ingen direktanalys."
+    "notes": "AI-poäng 7,4/20: adoption 2 (uppskattning), eff 3 (projekt/kalkyl men 8 anställda), rev 2 (AI-stöd till byggkunder, relationer personbundna), snabbhet 2, köpbarhet 1 (i likvidation sedan 2026-06-16, inga bokslut efter 2022-04). Bygg- och anläggningskonsult, SNI 71121, Solna/Stockholm, c/o advokatbyrå. Omsättning 165 102 tkr, resultat efter finansnetto 1 448 tkr, 8 anställda avser räkenskapsår 2022-04 – senaste bokslut (https://www.allabolag.se/foretag/creator-projekt-ab/solna/konsulter/2KGY3PNI5YF3I, hämtad 2026-12-14); 2021-04: 21,3 Mkr (Vainu, hämtad 2026-12-14). Konkurs inledd 2026-12-08 (Allabolag); Newsworthy 2023-07-10 uppger konkurs v. 27 2023 (motstridigt). Förvaltare ej hittad. Klarar inte kriteriet befintlig verksamhet. Uppsida 0, ingen payback (estimated: true). Rekommendation: avför. Se docs/companies/5591353163.md."
   }
 ]
