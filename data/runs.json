@@ -1,5 +1,19 @@
 [
   {
+    "at": "2026-12-14 07:42",
+    "task": "vd-rapport",
+    "result": "delvis",
+    "new_companies": 0,
+    "pages_read": 4,
+    "denied": [
+      {
+        "url": "https://www.bidpal.se/konkurser/foretag/5591353163/creator-projekt-ab",
+        "error": "client_error (statuskod ej angiven)"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. 8 WebSearch; 4 sidor lästa (Allabolag, Vainu, Newsworthy för Creator Projekt; naturskog.se), BidPal nekades. Fördjupning av Creator Projekt: AI-poäng 7,4, senaste bokslut 2022-04, likvidation sedan 2026-06-16, rekommendation avför. Ingen förvaltare hittad för Naturskog. Rapport med fyra beslut skriven."
+  },
+  {
     "at": "2026-12-11 07:12",
     "task": "screening",
     "result": "delvis",

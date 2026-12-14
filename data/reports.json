@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-14",
+    "author": "vd",
+    "title": "Vecka 51: Creator Projekt fördjupat – avför, pipelinen tom",
+    "decisions": [
+      {
+        "text": "Avföra Creator Projekt (7,4)? Senaste bokslut 2022-04, i likvidation sedan juni 2026 – ingen befintlig verksamhet.",
+        "company_id": "5591353163",
+        "deadline": "2026-12-16"
+      },
+      {
+        "text": "Avföra MI-Com Sweden (6,4)? Ca 36 Mkr i årstakt, agenturavtal följer inte med. (Inget beslut registrerat sedan 9/12.)",
+        "company_id": "5591432314",
+        "deadline": "2026-12-16"
+      },
+      {
+        "text": "Ska screeningen sålla bort bolag med bokslut äldre än 2 år, status likvidation eller förlängt räkenskapsår (omräknat till 12 mån)? Hade stoppat både MI-Com och Creator.",
+        "company_id": null,
+        "deadline": "2026-12-16"
+      },
+      {
+        "text": "Naturskog: utkast till förvaltaren direkt när förvaltaren publiceras, eller vänta på försäljningsannons? (Obesvarat sedan 9/12.)",
+        "company_id": "5566208012",
+        "deadline": "2026-12-16"
+      }
+    ],
+    "body": "## Läget\n- **3 aktiva bolag** (alla `granskas`), 7 avförda.\n- **Nytt sedan onsdag:** 1 bolag, Creator Projekt (screening 10/12). Fördjupat i dag: AI-poäng **7,4**. Omsättningen 165 Mkr är från 2022; bolaget har varit i likvidation sedan juni. Rekommendation: avför.\n- Inga beslut från 9/12 är registrerade i repot (MI-Com, räkenskapsår, Naturskog).\n- Inga buddeadlines inom 14 dagar. Naturskog saknar fortfarande publicerad förvaltare (bolagets egen sida senast uppdaterad 20/11).\n\n## Topp 5 just nu\n1. **Naturskog AB** (skogsskötsel, 61 Mkr): 7,6. Behålls; förvaltare okänd.\n2. **Creator Projekt AB** (byggkonsult, 165 Mkr 2022): 7,4. Ingen aktuell verksamhet.\n3. **MI-Com Sweden** (agentur, ca 36 Mkr/år): 6,4. Under gränsen.\n4–5. Inga fler kandidater.\n\nInget bolag når hög prioritet (≥ 12). Tredje veckan utan riktig kandidat.\n\n## Nästa vecka\n- **Screening:** vardagar 07:12. Föreslås: kontroll av bokslutsår, likvidation och räkenskapsårets längd före inläggning.\n- **Researchchef:** fortsätter leta förvaltare för Naturskog; avför Creator och MI-Com när ni beslutat.\n- **VD:** 1 av 3 fördjupningar använd. Nästa rapport onsdag 16/12 11:47.\n- Inga mejl skickas."
+  },
+  {
     "date": "2026-12-09",
     "author": "vd",
     "title": "Vecka 50 onsdag: beslut verkställda, ett nytt bolag under gränsen",
