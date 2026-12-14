@@ -1,5 +1,14 @@
 [
   {
+    "at": "2026-12-14 08:15",
+    "task": "screening",
+    "result": "ok",
+    "new_companies": 0,
+    "pages_read": 2,
+    "denied": [],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch -> startsidan -> alla-konkurser via två web-fetch-uppdrag. Granskade 100 konkurser (post 1–73 ordagrant, 74–100 ur modellsammanfattning, ej ordagrant). 1 hade omsättning ≥50 Mkr (Colivia Holding AB, 90,6 Mkr, holdingbolag, hoppades över). 0 föll mellan; resten under 50 Mkr (högst Kazoku IT 30,7 Mkr). 26 saknade omsättning i listan; 8 kontrollerades via WebSearch (Varmi Scandinavia, Amirat Stockholm, Thealth Sverige, Alka Transport & Entreprenad, Info media group Norden, 7 District Cosmetics, Urban Commerce, X2 i Sverige) men inga Allabolag/largestcompanies-träffar gav omsättning, så alla saknar omsättning efter alla steg och lades inte in (mest nyregistrerade småbolag). Inga analyser."
+  },
+  {
     "at": "2026-12-14 07:42",
     "task": "vd-rapport",
     "result": "delvis",
