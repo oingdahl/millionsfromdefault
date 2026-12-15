@@ -200,9 +200,9 @@
     "found_by": "screening",
     "assigned_to": "analys",
     "added": "2026-11-25",
-    "updated": "2026-12-08",
-    "updated_by": "researchchef",
-    "notes": "AI-poäng 7,6/20: adoption 2 (uppskattning), eff 2 (kostnaden är skogsarbete och maskiner), rev 2 (skogsbruksplan/skadebevakning men starka konkurrenter), snabbhet 2, köpbarhet 2 (egen konkursansökan, kundavtal personliga). Skogsskötsel i Vallentuna, grundat 2002, moderbolag Restra Group AB. Nettoomsättning 68 899/69 604/61 473 tkr 2022/2023/2024; resultat före skatt/efter finansnetto 1 470/5 592/98 tkr (largestcompanies.com 2022–23, allabolag.se 2024, hämtade 2026-11-28). 40 anställda (Allabolag, år ej angivet). Konkurs inledd 2026-11-23 (Allabolag) efter egen ansökan vid Attunda tingsrätt 2026-11-20 (naturskog.se). Systerbolaget Naturskog Biofuel AB omfattas inte. Förvaltare ej publicerad per 2026-11-28. Uppsida ~7 Mkr = 4 % marginal på 61,5 Mkr × 4 − köppris 3 Mkr (spann −3 till +10); estimated: true. Rekommendation: avför. Se docs/companies/5566208012.md. Ägarbeslut 2026-12-08 (svar på VD-rapport vecka 50): behåll i pipelinen."
+    "updated": "2026-12-15",
+    "updated_by": "OI",
+    "notes": "AI-poäng 7,6/20: adoption 2 (uppskattning), eff 2 (kostnaden är skogsarbete och maskiner), rev 2 (skogsbruksplan/skadebevakning men starka konkurrenter), snabbhet 2, köpbarhet 2 (egen konkursansökan, kundavtal personliga). Skogsskötsel i Vallentuna, grundat 2002, moderbolag Restra Group AB. Nettoomsättning 68 899/69 604/61 473 tkr 2022/2023/2024; resultat före skatt/efter finansnetto 1 470/5 592/98 tkr (largestcompanies.com 2022–23, allabolag.se 2024, hämtade 2026-11-28). 40 anställda (Allabolag, år ej angivet). Konkurs inledd 2026-11-23 (Allabolag) efter egen ansökan vid Attunda tingsrätt 2026-11-20 (naturskog.se). Systerbolaget Naturskog Biofuel AB omfattas inte. Förvaltare ej publicerad per 2026-11-28. Uppsida ~7 Mkr = 4 % marginal på 61,5 Mkr × 4 − köppris 3 Mkr (spann −3 till +10); estimated: true. Rekommendation: avför. Se docs/companies/5566208012.md. Ägarbeslut 2026-12-08 (svar på VD-rapport vecka 50): behåll i pipelinen. Ägarbeslut 2026-12-15: avvakta försäljningsannons innan utkast till förvaltaren tas fram."
   },
   {
     "id": "5563726065",
@@ -355,14 +355,14 @@
     "trustee": null,
     "bid_deadline": null,
     "analysis": "docs/companies/5591432314.md",
-    "status": "granskas",
-    "outcome": null,
+    "status": "avslutad",
+    "outcome": "avfört",
     "found_by": "screening",
-    "assigned_to": "vd",
+    "assigned_to": null,
     "added": "2026-12-09",
-    "updated": "2026-12-09",
-    "updated_by": "researchchef",
-    "notes": "AI-poäng 6,4/20: adoption 2 (uppskattning), eff 3 (order/offert/fakturering men 5 anställda), rev 1 (kunderna köper fysiska träningsredskap), snabbhet 2, köpbarhet 1 (agenturavtal följer normalt inte med, ingen hemsida/varumärke). Agentur för träningsredskap, Västerås (c/o Plaza Hotell), moderbolag CK-Grow AB. Nettoomsättning 23 015/27 090/18 315/53 546 tkr för 2022-06/2023-06/2024-06/2025-12; 2025-12 avser 18 månader (2024-07-01–2025-12-31), ca 35 700 tkr i årstakt (estimated: true) – under 50 Mkr-gränsen. Resultat efter finansnetto 39 tkr, eget kapital 215 tkr, revisorskommentarer av övrig allvarlig art (allabolag.se bokslut, hämtad 2026-12-09). Konkurs 2026-12-07 (konkurslistans lista); förvaltare ej hittad. Uppsida 0, ingen payback (estimated: true). Rekommendation: avför. Se docs/companies/5591432314.md."
+    "updated": "2026-12-15",
+    "updated_by": "OI",
+    "notes": "AI-poäng 6,4/20: adoption 2 (uppskattning), eff 3 (order/offert/fakturering men 5 anställda), rev 1 (kunderna köper fysiska träningsredskap), snabbhet 2, köpbarhet 1 (agenturavtal följer normalt inte med, ingen hemsida/varumärke). Agentur för träningsredskap, Västerås (c/o Plaza Hotell), moderbolag CK-Grow AB. Nettoomsättning 23 015/27 090/18 315/53 546 tkr för 2022-06/2023-06/2024-06/2025-12; 2025-12 avser 18 månader (2024-07-01–2025-12-31), ca 35 700 tkr i årstakt (estimated: true) – under 50 Mkr-gränsen. Resultat efter finansnetto 39 tkr, eget kapital 215 tkr, revisorskommentarer av övrig allvarlig art (allabolag.se bokslut, hämtad 2026-12-09). Konkurs 2026-12-07 (konkurslistans lista); förvaltare ej hittad. Uppsida 0, ingen payback (estimated: true). Rekommendation: avför. Se docs/companies/5591432314.md. Ägarbeslut 2026-12-15: avför."
   },
   {
     "id": "5591353163",
@@ -389,14 +389,14 @@
     "trustee": null,
     "bid_deadline": null,
     "analysis": "docs/companies/5591353163.md",
-    "status": "granskas",
-    "outcome": null,
+    "status": "avslutad",
+    "outcome": "avfört",
     "found_by": "screening",
-    "assigned_to": "vd",
+    "assigned_to": null,
     "added": "2026-12-10",
-    "updated": "2026-12-14",
-    "updated_by": "researchchef",
-    "notes": "AI-poäng 7,4/20: adoption 2 (uppskattning), eff 3 (projekt/kalkyl men 8 anställda), rev 2 (AI-stöd till byggkunder, relationer personbundna), snabbhet 2, köpbarhet 1 (i likvidation sedan 2026-06-16, inga bokslut efter 2022-04). Bygg- och anläggningskonsult, SNI 71121, Solna/Stockholm, c/o advokatbyrå. Omsättning 165 102 tkr, resultat efter finansnetto 1 448 tkr, 8 anställda avser räkenskapsår 2022-04 – senaste bokslut (https://www.allabolag.se/foretag/creator-projekt-ab/solna/konsulter/2KGY3PNI5YF3I, hämtad 2026-12-14); 2021-04: 21,3 Mkr (Vainu, hämtad 2026-12-14). Konkurs inledd 2026-12-08 (Allabolag); Newsworthy 2023-07-10 uppger konkurs v. 27 2023 (motstridigt). Förvaltare ej hittad. Klarar inte kriteriet befintlig verksamhet. Uppsida 0, ingen payback (estimated: true). Rekommendation: avför. Se docs/companies/5591353163.md."
+    "updated": "2026-12-15",
+    "updated_by": "OI",
+    "notes": "AI-poäng 7,4/20: adoption 2 (uppskattning), eff 3 (projekt/kalkyl men 8 anställda), rev 2 (AI-stöd till byggkunder, relationer personbundna), snabbhet 2, köpbarhet 1 (i likvidation sedan 2026-06-16, inga bokslut efter 2022-04). Bygg- och anläggningskonsult, SNI 71121, Solna/Stockholm, c/o advokatbyrå. Omsättning 165 102 tkr, resultat efter finansnetto 1 448 tkr, 8 anställda avser räkenskapsår 2022-04 – senaste bokslut (https://www.allabolag.se/foretag/creator-projekt-ab/solna/konsulter/2KGY3PNI5YF3I, hämtad 2026-12-14); 2021-04: 21,3 Mkr (Vainu, hämtad 2026-12-14). Konkurs inledd 2026-12-08 (Allabolag); Newsworthy 2023-07-10 uppger konkurs v. 27 2023 (motstridigt). Förvaltare ej hittad. Klarar inte kriteriet befintlig verksamhet. Uppsida 0, ingen payback (estimated: true). Rekommendation: avför. Se docs/companies/5591353163.md. Ägarbeslut 2026-12-15: avför."
   },
   {
     "id": "5568216740",
