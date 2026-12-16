@@ -1,5 +1,35 @@
 [
   {
+    "at": "2026-12-16 11:47",
+    "task": "vd-rapport",
+    "result": "delvis",
+    "new_companies": 0,
+    "pages_read": 3,
+    "denied": [
+      {
+        "url": "https://companies.funnelfeedr.com/sv/company/se/egna-elkraft-mpt-sverige-ab-5594905084",
+        "error": "PROVENANCE_REQUIRED (omdirigering från funnelfeedr.com, 302)"
+      },
+      {
+        "url": "https://www.op.se/naringsliv/efter-konkursen-sa-lange-fortsatter-driften",
+        "error": "client_error"
+      },
+      {
+        "url": "https://www.op.se/naringsliv/byggelit-ansoker-om-konkurs",
+        "error": "client_error"
+      },
+      {
+        "url": "https://www.ltz.se/ostersund/byggelit-har-ansokt-om-konkurs",
+        "error": "client_error"
+      },
+      {
+        "url": "https://www.op.se/naringsliv/45-jobb-forsvinner-jattesorgligt",
+        "error": "client_error"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. 9 WebSearch; 3 sidor lästa (årsredovisning via Risika för Egna elkraft; Beloud och Ekonomibladet för Söre/Byggelit), 5 nekade. Fördjupning av Egna elkraft (8,4, ca 35 Mkr i årstakt) och Söre Produktion (5,6); båda föreslås avföras. Rapport med två beslut skriven."
+  },
+  {
     "at": "2026-12-16 07:12",
     "task": "screening",
     "result": "ok",

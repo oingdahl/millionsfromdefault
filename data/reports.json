@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-16",
+    "author": "vd",
+    "title": "Vecka 51, onsdag: två nya fördjupade – båda föreslås avföras",
+    "decisions": [
+      {
+        "text": "Avföra Egna elkraft MPT Sverige (8,4)? 50,8 Mkr avser ett första år på ca 17,5 mån, ca 35 Mkr i årstakt – under 50 Mkr-gränsen.",
+        "company_id": "5594905084",
+        "deadline": "2026-12-21"
+      },
+      {
+        "text": "Avföra Söre Produktion (5,6)? Förlustbolag, nedläggning av produktionen beslutad före konkursen, låg AI-hävstång.",
+        "company_id": "5568216740",
+        "deadline": "2026-12-21"
+      }
+    ],
+    "body": "## Läget\n- **3 aktiva bolag** (alla `granskas`), 9 avförda.\n- **Beslut från måndagen registrerade (15/12):** Creator Projekt och MI-Com avförda, ingen ny screeningregel, Naturskog avvaktar försäljningsannons.\n- **Nytt sedan måndag:** 2 bolag från screeningen, båda fördjupade i dag:\n  - **Egna elkraft MPT Sverige** (energiförsäljning, Helsingborg): **8,4**. 50,8 Mkr avser första året på ca 17,5 mån, ca 35 Mkr i årstakt, under gränsen. Föreslås avföras.\n  - **Söre Produktion** (spånskivor, Lit, Byggelit-koncernen): **5,6**. Förluster 64,6 Mkr på tre år, nedläggning beslutad före konkursen, 32 varslade. Föreslås avföras.\n- Inga buddeadlines inom 14 dagar. Ingen förvaltare hittad för något av de tre aktiva bolagen.\n\n## Topp 5 just nu\n1. **Egna elkraft MPT** (ca 35 Mkr/år): 8,4. Under gränsen omräknat.\n2. **Naturskog AB** (skogsskötsel, 61 Mkr): 7,6. Avvaktar annons.\n3. **Söre Produktion** (137,8 Mkr, ej verifierat): 5,6. Ingen AI-hävstång, förlustbolag.\n4–5. Inga fler kandidater.\n\nInget bolag når hög prioritet (≥ 12). Fjärde veckan i rad.\n\n## Fram till måndag\n- **Screening:** vardagar 07:12.\n- **Researchchef:** avför Egna elkraft och Söre när ni beslutat; bevakar förvaltare och annons för Naturskog.\n- **VD:** 3 av 3 fördjupningar använda vecka 51. Nästa rapport måndag 21/12 07:42.\n- Inga mejl skickas."
+  },
+  {
     "date": "2026-12-14",
     "author": "vd",
     "title": "Vecka 51: Creator Projekt fördjupat – avför, pipelinen tom",
