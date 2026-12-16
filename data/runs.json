@@ -1,5 +1,19 @@
 [
   {
+    "at": "2026-12-16 07:12",
+    "task": "screening",
+    "result": "ok",
+    "new_companies": 1,
+    "pages_read": 3,
+    "denied": [
+      {
+        "url": "https://www.konkurslistan.se/alla-konkurser?ee29ab9a_page=2",
+        "error": "PROVENANCE_REQUIRED (sida 2, begärdes av ett web-fetch-uppdrag; ej nödvändig, sida 1 innehöll 100 poster)"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch -> startsidan -> alla-konkurser via två web-fetch-uppdrag + en uppföljning (post 1–50). Granskade 100 konkurser ordagrant. 2 hade omsättning ≥50 Mkr och nytt: Egna elkraft MPT Sverige AB (50,8 Mkr, lades in, prel. AI-poäng ca 9,4) och Byggelitgruppen (holding, redan känd Söre-siffra, hoppades över); Söre Produktion fanns redan. Västra Götalands Bygg och Tak 49,7 Mkr och Söre Energi 38,0 Mkr föll under gränsen. Ca 30 saknade omsättning i listan; 8 kontrollerades via WebSearch (Egna elkraft, Turtech, Södra Hallands grossist, Bjuv Stenhus, Värmlands Bygg & VVS, Luleå Redovisningsbyrå, Konsultcompagniet, JS Cons & Rek): ingen gav Allabolag/largestcompanies-träff för rätt bolag, de lades inte in. Inga analyser (inget nytt bolag ≥11)."
+  },
+  {
     "at": "2026-12-15 07:12",
     "task": "screening",
     "result": "ok",
