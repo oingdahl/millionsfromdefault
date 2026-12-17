@@ -1,5 +1,19 @@
 [
   {
+    "at": "2026-12-17 07:12",
+    "task": "screening",
+    "result": "delvis",
+    "new_companies": 1,
+    "pages_read": 6,
+    "denied": [
+      {
+        "url": "https://companies.funnelfeedr.com/sv/company/se/wakakuu-ab-5566919642",
+        "error": "PROVENANCE_REQUIRED (omdirigering från funnelfeedr.com, 302)"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch -> konkurslistan.se -> alla-konkurser, två uppdrag (post 1–50, 51–100), 100 konkurser granskade ordagrant. 62 under 50 Mkr (bl.a. Team Wessman 32 Mkr, Västra Götalands Bygg och Tak 49,7 Mkr), ca 29 saknade omsättning (utöver föreningar/holding); 7 sökningar (Norrby Såg, Turtech, Northmaint, Södra Hallands grossist, Konsultcompagniet, JS Cons & Rek, Luleå Redovisningsbyrå) gav ingen Allabolag/largestcompanies-träff. Nytt: Wakakuu AB (75,9 Mkr, preliminärt 8,8). Inga analyser (ingen ≥ 11)."
+  },
+  {
     "at": "2026-12-16 11:47",
     "task": "vd-rapport",
     "result": "delvis",
