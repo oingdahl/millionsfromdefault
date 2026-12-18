@@ -1,5 +1,23 @@
 [
   {
+    "at": "2026-12-18 07:12",
+    "task": "screening",
+    "result": "delvis",
+    "new_companies": 1,
+    "pages_read": 5,
+    "denied": [
+      {
+        "url": "https://www.konkurslistan.se/alla-konkurser?ee29ab9a_page=2",
+        "error": "PROVENANCE_REQUIRED (nästa-länk från listan, behörighet ej besvarad)"
+      },
+      {
+        "url": "https://largestcompanies.com/company/Thoman--Fuchs-Entreprenad-AB-499001/closing-figures-and-key-ratios",
+        "error": "ROBOTS_UNREACHABLE (adress från WebSearch)"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch -> konkurslistan.se -> alla-konkurser, två uppdrag; post 1–50 lästa ordagrant, post 51–68 (69–72 osäkra) lästa, 73–100 ej lästa (sida 2 nekad), alltså ca 68 av 100 granskade. Ca 22 saknade omsättning (utöver föreningar/holding); 5 sökningar (Thoman & Fuchs, Zeus bemanning, Tessie C, Handelshuset BioTech Research, Concent Utveckling Holding) – bara Thoman & Fuchs gav träff (syna.se). Under 50 Mkr: bl.a. Team Wessman 32 Mkr, QO Söder 11,4 Mkr. Nytt: Thoman & Fuchs Entreprenad AB (55,5 Mkr, preliminärt 10,4). Inga analyser (ingen ≥ 11)."
+  },
+  {
     "at": "2026-12-17 07:12",
     "task": "screening",
     "result": "delvis",
