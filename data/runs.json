@@ -1,5 +1,23 @@
 [
   {
+    "at": "2026-12-21 07:12",
+    "task": "screening",
+    "result": "delvis",
+    "new_companies": 1,
+    "pages_read": 5,
+    "denied": [
+      {
+        "url": "https://www.konkurslistan.se/alla-konkurser?ee29ab9a_page=2",
+        "error": "PROVENANCE_REQUIRED (nästa-länk från listan, behörighet ej besvarad)"
+      },
+      {
+        "url": "https://www.allabolag.se/nyckeltal/pan-vision-aktiebolag/gc3b6teborg/datorer-kringutrustningar/2K1T19SI5YCUH",
+        "error": "client_error (länk från bokslutssidan)"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch -> konkurslistan.se -> alla-konkurser, två uppdrag; post 1–67 lästa ordagrant (post 68 trunkerad), 69–100 endast ur modellsammanfattning (ej ordagrant), alltså ca 100 av 100 granskade men 69–100 ej verifierade. Ca 20 saknade omsättning efter 4 sökningar (PAN Vision, Interbios, U A Kött, Zeus bemanning; ingen träff på de tre sista). Under 50 Mkr: bl.a. Team Wessman 32 Mkr, Gastron Sweden 19,4 Mkr, QO Söder 11,4 Mkr. Nytt: PAN Vision AB (115 Mkr, preliminärt 6,2). Inga analyser (ingen ≥ 11)."
+  },
+  {
     "at": "2026-12-18 07:12",
     "task": "screening",
     "result": "delvis",
