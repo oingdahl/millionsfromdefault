@@ -1,5 +1,27 @@
 [
   {
+    "at": "2026-12-21 07:42",
+    "task": "vd-rapport",
+    "result": "delvis",
+    "new_companies": 0,
+    "pages_read": 13,
+    "denied": [
+      {
+        "url": "https://www.konkurslistan.se/konkurser/5566919642",
+        "error": "PROVENANCE_REQUIRED (behörighet ej besvarad)"
+      },
+      {
+        "url": "https://largestcompanies.com/company/Thoman--Fuchs-Entreprenad-AB-499001/closing-figures-and-key-ratios",
+        "error": "ROBOTS_UNREACHABLE (adress från WebSearch)"
+      },
+      {
+        "url": "https://companies.funnelfeedr.com/sv/company/se/thoman-fuchs-entreprenad-ab-5567754964",
+        "error": "PROVENANCE_REQUIRED (omdirigering från funnelfeedr.com)"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja; WebFetch direkt nej i huvudsessionen, men ja i analys-agenterna; web-fetch-agent ej använd. 3 analys-agenter parallellt (44 WebSearch, 13 sidor lästa, 3 nekade): Thoman & Fuchs 9,4, Wakakuu 8,8, PAN Vision 6,2 – alla föreslås avföras. Förvaltare hittades inte för något. Rapport med 5 beslut skriven."
+  },
+  {
     "at": "2026-12-21 07:12",
     "task": "screening",
     "result": "delvis",
