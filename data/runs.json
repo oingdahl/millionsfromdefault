@@ -1,5 +1,19 @@
 [
   {
+    "at": "2026-12-22 07:12",
+    "task": "screening",
+    "result": "delvis",
+    "new_companies": 2,
+    "pages_read": 4,
+    "denied": [
+      {
+        "url": "https://www.largestcompanies.com/company/Kenova-AB-1164579/closing-figures-and-key-ratios",
+        "error": "ROBOTS_UNREACHABLE (adress från WebSearch)"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch -> konkurslistan.se -> alla-konkurser, två uppdrag; post 1–100 lästa ordagrant. Efter 5 sökningar (Redassons Åkeri, FE business grupp, Bygg Inredning Design Projekt, Kenova, Stenbergs) saknade ca 40 av 100 omsättning (varav tre större kandidater utan träff; resten holdingbolag, föreningar och mikrobolag); ca 50 föll under 50 Mkr (t.ex. Stenbergs i Bettna 44,4 Mkr). PAN Vision fanns redan. Nya: Kenova AB (65,2 Mkr, prel. 9,4) och Stenbergs Bil i Katrineholm AB (77,4 Mkr, prel. 8,4). Inga analyser (ingen ≥ 11)."
+  },
+  {
     "at": "2026-12-21 07:42",
     "task": "vd-rapport",
     "result": "delvis",
