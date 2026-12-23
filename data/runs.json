@@ -1,5 +1,14 @@
 [
   {
+    "at": "2026-12-23 11:49",
+    "task": "vd-rapport",
+    "result": "ok",
+    "new_companies": 0,
+    "pages_read": 0,
+    "denied": [],
+    "note": "Verktyg: WebSearch, agent web-fetch och analys-agenter tillgängliga men inte använda – veckans 3 fördjupningar (vecka 52) användes i måndags, så ingen analys och ingen webbhämtning. 4 nya bolag sedan måndag (alla prel. < 11) prioriterade; rapport med 5 beslut skriven (alla överförda från måndag, inga ägarbeslut sedan dess)."
+  },
+  {
     "at": "2026-12-23 07:12",
     "task": "screening",
     "result": "delvis",

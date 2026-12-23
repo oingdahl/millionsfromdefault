@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-23",
+    "author": "vd",
+    "title": "Vecka 52, onsdag: fyra nya under 11 – inga fördjupningar kvar denna vecka",
+    "decisions": [
+      {
+        "text": "Avföra Egna elkraft MPT och Söre Produktion? Öppet sedan 16/12, deadline i dag.",
+        "company_id": null,
+        "deadline": "2026-12-23"
+      },
+      {
+        "text": "Avföra Thoman & Fuchs Entreprenad (9,4)? Nära noll-marginal, personal och avtal följer sannolikt inte med.",
+        "company_id": "5567754964",
+        "deadline": "2026-12-28"
+      },
+      {
+        "text": "Avföra Wakakuu (8,8)? Märkesavtal och lager bär värdet och följer knappast med.",
+        "company_id": "5566919642",
+        "deadline": "2026-12-28"
+      },
+      {
+        "text": "Avföra PAN Vision (6,2)? Utgivaravtalen följer inte med, krympande förlustaffär.",
+        "company_id": "5565922480",
+        "deadline": "2026-12-28"
+      },
+      {
+        "text": "Sex veckor utan bolag ≥ 12: behåll 50 Mkr-gränsen eller pröva t.ex. 30 Mkr för tjänstebolag med hög AI-hävstång?",
+        "company_id": null,
+        "deadline": "2026-12-28"
+      }
+    ],
+    "body": "## Läget\n- **10 aktiva:** 6 `granskas`, 4 `ny`. 9 avförda.\n- **Inga beslut från er sedan måndag** – fem beslut ligger öppna (två sedan 16/12).\n- **Nytt sedan måndag:** 4 bolag från screeningen, alla preliminärt under 11:\n  - **Kenova** (VVS, Gotland, 65 Mkr, 60 anst.): **9,4** prel. Service och akutjobb ger viss snabbhetsfördel.\n  - **Stenbergs Bil i Katrineholm** (bilhandel, 77 Mkr): **8,4** prel. Omsättningen oklar (126 Mkr 2024 enligt Syna), märkesavtal följer sällan med.\n  - **Byggbröderna i Falkenberg** (bygg, 119 Mkr): **7,6** prel.\n  - **WR Montör** (bygginstallation, Hörby, 59 Mkr): **7,6** prel.\n- **Inga fördjupningar i dag:** veckans 3 användes i måndags.\n- Inga buddeadlines inom 14 dagar. Ingen förvaltare känd för något aktivt bolag.\n\n## Topp 5 just nu\n1. **Kenova** – 9,4 prel. Störst personalstyrka, fördjupas först.\n2. **Thoman & Fuchs** – 9,4. Föreslås avföras.\n3. **Wakakuu** – 8,8. Föreslås avföras.\n4. **Stenbergs Bil** – 8,4 prel. Omsättningen behöver bekräftas.\n5. **Egna elkraft MPT** – 8,4. Föreslås avföras.\n\nInget bolag når hög prioritet (≥ 12). **Sjätte veckan i rad.**\n\n## Fram till måndag\n- **Screening:** vardagar 07:12 (24–25/12 helgdagar, troligen få nya).\n- **Researchchef:** avför bolagen när ni beslutat.\n- **VD:** måndag 28/12 (vecka 53) fördjupas **Kenova** och **Stenbergs Bil**, och en tredje om screeningen ger något bättre.\n- Inga mejl skickas."
+  },
+  {
     "date": "2026-12-21",
     "author": "vd",
     "title": "Vecka 52: tre nya fördjupade – alla föreslås avföras",
