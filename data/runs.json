@@ -1,5 +1,19 @@
 [
   {
+    "at": "2026-12-23 07:12",
+    "task": "screening",
+    "result": "delvis",
+    "new_companies": 2,
+    "pages_read": 3,
+    "denied": [
+      {
+        "url": "https://www.konkurslistan.se/alla-konkurser?ee29ab9a_page=2",
+        "error": "PROVENANCE_REQUIRED (behörighet ej besvarad)"
+      }
+    ],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch -> konkurslistan.se -> alla-konkurser, två uppdrag; post 1–73 lästa ordagrant (uppdrag B stoppades av nekad sida 2 och sidtrunkering; 27 poster ur modellsammanfattning ej räknade som ordagranna, de var kända från 12-22). 8 sökningar efter saknad omsättning (Byggbröderna, WR Montör, Bjästa Aluminium, Amissa Engineering, Östgöta Larm, Interbios, U A Kött, Huggkubbe) gav ingen omsättning; ca 30 av granskade saknade omsättning efter alla steg (mest mikrobolag, holding, föreningar); ca 35 föll under 50 Mkr. Nya: Byggbröderna i Falkenberg AB (119,3 Mkr, prel. 7,6) och WR Montör AB (58,7 Mkr, prel. 7,6), omsättning enligt listan. Inga analyser (ingen ≥ 11)."
+  },
+  {
     "at": "2026-12-22 07:12",
     "task": "screening",
     "result": "delvis",
