@@ -1,5 +1,14 @@
 [
   {
+    "at": "2026-12-25 07:12",
+    "task": "screening",
+    "result": "ok",
+    "new_companies": 1,
+    "pages_read": 2,
+    "denied": [],
+    "note": "Verktyg: WebSearch ja, WebFetch direkt nej, agent web-fetch ja. Väg: WebSearch -> konkurslistan.se -> alla-konkurser, två uppdrag (A: post 1–50, B: post 51–100), båda lyckades (sida 1, cachad kopia 2026-12-24). 100 konkurser granskades ordagrant; 37 saknade omsättning efter alla steg (4 extra omsättningssökningar utan resultat: Västerorts BMF, Byggmetoder Scandinavia, Bjästa Aluminium & Glas, Säffle Fastighetsservice), 59 föll under 50 Mkr, 3 hade minst 50 Mkr men fanns redan (Byggbröderna, WR Montör, Stenbergs Bil i Katrineholm). Nytt: Västerorts BMF AB (151 Mkr, prel. 6,6 poäng). Inga analyser (inget bolag ≥ 11)."
+  },
+  {
     "at": "2026-12-24 07:12",
     "task": "screening",
     "result": "ok",
